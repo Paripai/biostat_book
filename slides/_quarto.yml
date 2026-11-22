@@ -13,7 +13,10 @@ author: "Asst. Prof. Dr. Parichart Pattarapanitchai"
 format:
   revealjs:
     scrollable: true
-    # Slides scroll, so do not shrink figures to the space left on the screen
+    # Disable swipe navigation so Apple Pencil strokes are not read as slide swipes
+    touch: false
+    # Disable pinch-zoom/scroll gestures inside slides
+    controls: true
     auto-stretch: false
     slide-number: true
     slide-level: 2
