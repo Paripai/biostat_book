@@ -35,7 +35,9 @@ format:
       key: "q"
       color: "red"
       pointerSize: 18
-    include-after-body: pointer-button.html
+    include-after-body: 
+      - pointer-button.html
+      - pencil-only.html
 
 execute:
   echo: false
