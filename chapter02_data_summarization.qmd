@@ -124,6 +124,38 @@ kable(ct, col.names = c("Measure", "Best For", "Example"),
   column_spec(3, width = pdf_w("2.5in"))
 ```
 
+## Your Turn 2.1: Mean, Median and Mode
+
+A nurse records the time (minutes) taken to answer 10 call lights on a
+ward:
+
+$$4, \; 7, \; 3, \; 5, \; 12, \; 5, \; 6, \; 4, \; 5, \; 9$$
+
+**(a)** Find the mean.
+
+**(b)** Find the median.
+
+**(c)** Find the mode.
+
+**(d)** Which measure would you report as the typical response time, and why?
+
+::: {.workspace lines="8"}
+:::
+
+::: {.answer title="Your Turn 2.1"}
+In order: $3, \; 4, \; 4, \; 5, \; 5, \; 5, \; 6, \; 7, \; 9, \; 12$
+
+**(a)** $\bar{x} = \dfrac{3+4+4+5+5+5+6+7+9+12}{10} = \dfrac{60}{10} = \mathbf{6.0}$ minutes
+
+**(b)** $n = 10$ (even), so the median is the average of the 5th and 6th
+values: $\dfrac{5 + 5}{2} = \mathbf{5}$ minutes
+
+**(c)** 5 appears three times, more than any other value: mode = **5** minutes
+
+**(d)** The **median** (5 minutes). The long wait of 12 minutes pulls the
+mean (6.0) above most of the values, so the data are skewed to the right.
+:::
+
 ---
 
 ## Measures of Variability
@@ -373,6 +405,51 @@ The relatively large SD reflects the wide spread, largely influenced
 by the patient with 110 bpm.
 :::
 
+## Your Turn 2.2: Range, Variance and SD
+
+The weight gain (kg) during pregnancy of 6 women was recorded:
+
+$$10, \; 12, \; 14, \; 9, \; 15, \; 12$$
+
+**(a)** Find the mean and the median.
+
+**(b)** Find the range.
+
+**(c)** Complete the table, then use the computational formula to find the
+sample variance $s^2$ and the standard deviation $s$.
+
+| $x$ | 10 | 12 | 14 | 9 | 15 | 12 | Total |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| $x^2$ | | | | | | | |
+
+::: {.workspace lines="8"}
+:::
+
+::: {.answer title="Your Turn 2.2"}
+**(a)** $\bar{x} = \dfrac{72}{6} = \mathbf{12}$ kg. In order: 9, 10, 12, 12,
+14, 15; $n = 6$ (even), so median $= \dfrac{12 + 12}{2} = \mathbf{12}$ kg.
+
+**(b)** Range $= 15 - 9 = \mathbf{6}$ kg
+
+**(c)**
+
+| $x$ | 10 | 12 | 14 | 9 | 15 | 12 | **72** |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| $x^2$ | 100 | 144 | 196 | 81 | 225 | 144 | **890** |
+
+$$n\sum x^2 - \left(\sum x\right)^2 = 6(890) - 72^2 = 5{,}340 - 5{,}184 = 156$$
+
+$$s^2 = \frac{156}{6(6-1)} = \frac{156}{30} = \mathbf{5.20} \text{ kg}^2
+\qquad s = \sqrt{5.20} = \mathbf{2.28} \text{ kg}$$
+
+The women gained **12 ± 2.28 kg** on average.
+:::
+
+---
+
+::: {.quiz steps="Quiz M3"}
+:::
+
 ---
 
 # Pictorial Summarization
@@ -519,6 +596,51 @@ so the data are **right-skewed**. Both wards in the box plot above are
 right-skewed too.
 :::
 
+## Your Turn 2.3: Quartiles, Outliers and the Box Plot
+
+Length of stay (days) after hip surgery of 12 patients, already in order:
+
+$$4, \; 5, \; 5, \; 6, \; 7, \; 7, \; 8, \; 9, \; 10, \; 11, \; 13, \; 25$$
+
+**(a)** Find $Q_1$, the median and $Q_3$. Show each position.
+
+**(b)** Find the IQR.
+
+**(c)** Find the lower and upper fences. Is there an outlier?
+
+**(d)** Sketch the box plot. Where do the whiskers end?
+
+**(e)** Is the distribution symmetric, right-skewed or left-skewed? Give a reason.
+
+::: {.workspace lines="12"}
+:::
+
+::: {.answer title="Your Turn 2.3"}
+**(a)**
+
+- $Q_1$: position $0.25(12+1) = 3.25$, so $Q_1 = 5 + 0.25(6 - 5) = \mathbf{5.25}$ days
+- Median: position $0.50(12+1) = 6.5$, so median $= \dfrac{7 + 8}{2} = \mathbf{7.5}$ days
+- $Q_3$: position $0.75(12+1) = 9.75$, so $Q_3 = 10 + 0.75(11 - 10) = \mathbf{10.75}$ days
+
+**(b)** IQR $= 10.75 - 5.25 = \mathbf{5.5}$ days
+
+**(c)** $1.5 \times \text{IQR} = 8.25$
+
+- Lower fence $= 5.25 - 8.25 = -3$ days
+- Upper fence $= 10.75 + 8.25 = 19$ days
+
+**25 days** is above 19, so it is an **outlier**. No value is below $-3$.
+
+**(d)** The box runs from 5.25 to 10.75 with a line at the median 7.5.
+The lower whisker ends at the smallest value, **4**; the upper whisker ends
+at the largest value that is not an outlier, **13**. The value 25 is drawn
+as a separate circle.
+
+**(e)** **Right-skewed.** $\text{median} - Q_1 = 2.25$ is smaller than
+$Q_3 - \text{median} = 3.25$, the outlier is on the right, and the mean
+($110/12 = 9.17$) is larger than the median (7.5).
+:::
+
 ---
 
 ## Choosing the Right Chart
@@ -581,6 +703,32 @@ would pull the mean upward, making it misleading. The median better
 represents the "typical" patient.
 :::
 
+## Your Turn 2.4: Choosing the Summary and the Chart
+
+For each variable, choose the best summary measure and the best chart.
+
+**(a)** The ward (Medical, Surgical, Paediatric) of 300 patients admitted last month.
+
+**(b)** Pain level (None, Mild, Moderate, Severe) of 80 patients after surgery.
+
+**(c)** Fasting blood sugar (mg/dL) of 150 adults at a health check-up; the
+histogram is roughly symmetric.
+
+**(d)** Days to wound healing, compared between two types of dressing; a
+few wounds took much longer to heal.
+
+::: {.workspace lines="6"}
+:::
+
+::: {.answer title="Your Turn 2.4"}
+| Variable | Data Type | Best Summary | Best Chart |
+|---|---|---|---|
+| a. Ward | Categorical: Nominal | Mode | Bar chart |
+| b. Pain level | Categorical: Ordinal | Median (or mode) | Bar chart |
+| c. Fasting blood sugar | Numerical: Continuous, symmetric | Mean and SD | Histogram |
+| d. Days to healing | Numerical, right-skewed | Median and IQR | Box plot, one box per dressing |
+:::
+
 ---
 
 # Key Takeaways
@@ -625,6 +773,9 @@ represents the "typical" patient.
 | Outlier fences | $Q_1 - 1.5 \times \text{IQR}$ and $Q_3 + 1.5 \times \text{IQR}$ | Values outside are outliers on a box plot |
 
 : Formulas in this chapter {.striped}
+
+::: {.quiz steps="Quiz M4"}
+:::
 
 ---
 
@@ -705,4 +856,7 @@ Should she use the mean or median as the baseline? Explain.
 We will learn what a random variable is, how probabilities work,
 and why the **normal distribution** (bell curve) is so important
 in health science research.
+:::
+
+::: {.solutions-here}
 :::

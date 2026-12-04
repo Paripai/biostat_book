@@ -209,6 +209,39 @@ admitted to a medical ward:
 | Discharge status | **Categorical – Nominal** | Three categories, no natural order |
 :::
 
+## Your Turn 1.1: Classify Each Variable
+
+A nurse in an intensive care unit (ICU) records the following for every
+patient admitted:
+
+| Variable | Recorded Values |
+|---|---|
+| Hospital number (HN) | 6501234, 6501235, ... |
+| Health insurance scheme | Universal coverage, Social security, Civil servant |
+| Level of consciousness | Alert, Drowsy, Stuporous, Comatose |
+| Respiratory rate | 18, 22, 28, ... (breaths per minute) |
+| Oxygen saturation (SpO2) | 94.5, 97.0, 99.0, ... (%) |
+| Number of pressure ulcers | 0, 1, 2, ... |
+| Satisfaction with care | 1 = very dissatisfied, ..., 5 = very satisfied |
+
+Classify each variable as **nominal**, **ordinal**, **discrete** or
+**continuous**, and give a short reason.
+
+::: {.workspace lines="8"}
+:::
+
+::: {.answer title="Your Turn 1.1"}
+| Variable | Data Type | Reason |
+|---|---|---|
+| Hospital number | Identifier, not analyzed | Just a label for each patient |
+| Insurance scheme | **Categorical: Nominal** | Three categories with no order |
+| Level of consciousness | **Categorical: Ordinal** | Categories with a clear order (alert to comatose) |
+| Respiratory rate | **Numerical: Discrete** | Counted breaths, whole numbers only |
+| SpO2 | **Numerical: Continuous** | Measured, can take decimal values |
+| Number of pressure ulcers | **Numerical: Discrete** | Counted, whole numbers only |
+| Satisfaction (1--5) | **Categorical: Ordinal** | The numbers are codes for ordered categories; the gaps between them are not equal |
+:::
+
 ---
 
 # Population and Sample
@@ -363,6 +396,47 @@ The same group can be a population in one study and a sample in another —
 it is the *research question* that decides.
 :::
 
+## Your Turn 1.2: Population, Sample, Parameter or Statistic?
+
+A district hospital has 850 registered patients with hypertension. A nurse
+randomly selects 40 of them and measures each patient's systolic blood
+pressure (SBP) and records whether the patient smokes. Patient no. 12 has
+an SBP of 152 mmHg. The mean SBP of the 40 patients is 138.6 mmHg.
+
+Choose from: *population, sample, parameter, statistic, variable,
+observation*.
+
+**(a)** All 850 registered patients with hypertension are the ________.
+
+**(b)** The 40 selected patients are the ________.
+
+**(c)** SBP is a ________, and smoking status is also a ________.
+
+**(d)** "152 mmHg", recorded for patient no. 12, is an ________.
+
+**(e)** The mean SBP of all 850 patients (unknown) is a ________.
+
+**(f)** The value 138.6 mmHg is a ________.
+
+::: {.workspace lines="4"}
+:::
+
+::: {.answer title="Your Turn 1.2"}
+**(a)** population: the whole group the nurse wants to know about.
+
+**(b)** sample: a subset selected from the population.
+
+**(c)** variable (both): characteristics that are measured or recorded for
+each patient.
+
+**(d)** observation: one recorded value for one individual.
+
+**(e)** parameter: a numerical summary of the **population**.
+
+**(f)** statistic: a numerical summary calculated from the **sample**; it is
+used to estimate the parameter in (e).
+:::
+
 ---
 
 # Key Takeaways
@@ -384,6 +458,9 @@ it is the *research question* that decides.
 
 5. We use **statistics** calculated from samples to estimate **parameters**
    of the population — this is the core idea behind all of biostatistics.
+:::
+
+::: {.quiz steps="Quiz M1 | Lab 1: SPSS, Data View and Variable View, data entry | Quiz M2"}
 :::
 
 ---
@@ -446,4 +523,7 @@ a **discrete** or **continuous** variable:
 **Chapter 2: Data Summarization** — How do we make sense of a large set of
 patient data? We will learn to calculate means, medians, standard deviations,
 and draw charts that tell a clear story.
+:::
+
+::: {.solutions-here}
 :::

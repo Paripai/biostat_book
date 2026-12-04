@@ -6,3 +6,14 @@ probability distributions, estimation, hypothesis testing,
 and an introduction to statistical modeling.
 
 All examples use health and clinical contexts.
+## How to use this book {.unnumbered}
+
+Each **Example** in a chapter is followed by a **Your Turn**: a similar
+problem for you to solve yourself before looking at the answer.
+
+- **On the web**, the solution is hidden in a box. Try the problem first,
+  then click the box to check your work.
+- **In the PDF**, each Your Turn has space to write your solution, and the
+  solutions are at the end of the chapter, under *Solutions to Your Turn*.
+
+The **Exercises** at the end of each chapter are extra practice.

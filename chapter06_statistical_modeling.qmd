@@ -321,6 +321,70 @@ age and systolic blood pressure ($r = `r sprintf("%.2f", r1)`$, $df = `r n - 2`$
 $p = `r sprintf("%.3f", cor.test(age, sbp)$p.value)`$): older adults tend to have higher SBP.
 :::
 
+## Your Turn 6.1: Calculating and Testing Pearson's r
+
+A nurse records the hours of exercise per week ($x$) and the resting heart
+rate ($y$, beats per minute) of 6 adults:
+
+| Adult | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Exercise $x$ (hours/week) | 1 | 2 | 3 | 5 | 6 | 8 |
+| Heart rate $y$ (bpm) | 80 | 82 | 75 | 76 | 70 | 71 |
+
+**(a)** Make a table of $x$, $y$, $x^2$, $y^2$ and $xy$, and calculate
+Pearson's $r$ (3 decimals).
+
+**(b)** Describe the relationship.
+
+**(c)** Test at $\alpha = 0.05$ whether there is a significant linear
+relationship.
+
+::: {.workspace lines="16"}
+:::
+
+::: {.answer title="Your Turn 6.1"}
+**(a)**
+
+| $x$ | $y$ | $x^2$ | $y^2$ | $xy$ |
+|:-:|:-:|:-:|:-:|:-:|
+| 1 | 80 | 1 | 6,400 | 80 |
+| 2 | 82 | 4 | 6,724 | 164 |
+| 3 | 75 | 9 | 5,625 | 225 |
+| 5 | 76 | 25 | 5,776 | 380 |
+| 6 | 70 | 36 | 4,900 | 420 |
+| 8 | 71 | 64 | 5,041 | 568 |
+| **25** | **454** | **139** | **34,466** | **1,837** |
+
+$$n\sum xy - \sum x \sum y = 6(1{,}837) - 25(454) = 11{,}022 - 11{,}350 = -328$$
+$$n\sum x^2 - \left(\sum x\right)^2 = 6(139) - 25^2 = 834 - 625 = 209$$
+$$n\sum y^2 - \left(\sum y\right)^2 = 6(34{,}466) - 454^2 = 206{,}796 - 206{,}116 = 680$$
+$$r = \frac{-328}{\sqrt{209 \times 680}} = \frac{-328}{\sqrt{142{,}120}} = \frac{-328}{376.988} = \mathbf{-0.870}$$
+
+**(b)** A **very strong negative** linear relationship ($|r| \geq 0.80$):
+adults who exercise more tend to have a lower resting heart rate.
+
+**(c)**
+
+**Step 1.** $H_0: \rho = 0$; $H_1: \rho \neq 0$
+
+**Step 2.** $\alpha = 0.05$
+
+**Step 3.**
+$$t_{cal} = \frac{r\sqrt{n-2}}{\sqrt{1-r^2}} = \frac{-0.870\sqrt{4}}{\sqrt{1 - 0.757}} = \frac{-1.740}{0.493} = \mathbf{-3.529}, \qquad df = 6 - 2 = 4$$
+
+**Step 4.** $t_{0.975,\,4} = 2.776$. Since $|t_{cal}| = 3.529 > 2.776$, the
+test statistic falls in the rejection region.
+
+**Step 5.** **Reject $H_0$.** At the 0.05 level, there is a significant
+negative linear relationship between hours of exercise and resting heart
+rate.
+:::
+
+---
+
+::: {.quiz steps="Quiz F7 | Lab 6.2: Correlation (Bivariate) | Quiz F8"}
+:::
+
 ---
 
 # Simple Linear Regression
@@ -511,6 +575,39 @@ ggplot(df1, aes(x = age, y = sbp)) +
   theme_minimal(base_size = 13) +
   theme(panel.grid.minor = element_blank())
 ```
+
+## Your Turn 6.2: Fitting a Regression Line
+
+Use the data in Your Turn 6.1 (exercise $x$, heart rate $y$).
+
+**(a)** Find the regression equation $\hat{Y} = b_0 + b_1 X$.
+
+**(b)** Interpret the slope.
+
+**(c)** Predict the resting heart rate of an adult who exercises 4 hours per
+week.
+
+**(d)** Calculate and interpret $R^2$.
+
+::: {.workspace lines="10"}
+:::
+
+::: {.answer title="Your Turn 6.2"}
+**(a)** Reusing the numbers from Your Turn 6.1:
+$$b_1 = \frac{-328}{209} = -1.5694$$
+$$\bar{x} = \frac{25}{6} = 4.1667, \qquad \bar{y} = \frac{454}{6} = 75.6667$$
+$$b_0 = \bar{y} - b_1\bar{x} = 75.6667 - (-1.5694)(4.1667) = 75.6667 + 6.5392 = 82.21$$
+$$\boxed{\hat{Y} = 82.21 - 1.5694X}$$
+
+**(b)** For each extra hour of exercise per week, the resting heart rate
+**decreases** by about **1.57 beats per minute** on average.
+
+**(c)** $\hat{Y} = 82.21 - 1.5694(4) = 82.21 - 6.28 = \mathbf{75.9}$ bpm
+
+**(d)** $R^2 = r^2 = (-0.8701)^2 = \mathbf{0.757}$. Hours of exercise explain
+**75.7%** of the variation in resting heart rate; the other 24.3% is due to
+other factors.
+:::
 
 ---
 
@@ -742,6 +839,62 @@ BMI is a statistically significant predictor of fasting blood glucose.
 $$\hat{Y} = 48.32 + 2.91 \times 28 = 48.32 + 81.48 = 129.8 \text{ mg/dL}$$
 :::
 
+## Your Turn 6.3: Interpreting SPSS Output
+
+A researcher uses SPSS to study whether **gestational age (weeks)** predicts
+**birth weight (g)** in 50 babies.
+
+**Model Summary:**
+
+| R | R² | Adjusted R² | Std. Error |
+|:---:|:---:|:---:|:---:|
+| 0.742 | 0.551 | 0.542 | 312.6 |
+
+**Coefficients:**
+
+| | B | Std. Error | t | Sig. | Lower | Upper |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Constant | -3,410.5 | 812.3 | -4.20 | < 0.001 | -5,044.0 | -1,777.0 |
+| Gestational age | 172.4 | 22.4 | 7.70 | < 0.001 | 127.4 | 217.4 |
+
+*(Lower and Upper are the 95% Confidence Interval for B.)*
+
+**(a)** Which variable is $X$ and which is $Y$?
+
+**(b)** Describe the correlation and interpret $R^2$.
+
+**(c)** Write the regression equation and interpret the slope.
+
+**(d)** Is gestational age a significant predictor? Give two reasons from
+the output.
+
+**(e)** Does the Constant have a clinical meaning here?
+
+**(f)** Predict the birth weight of a baby born at 38 weeks.
+
+::: {.workspace lines="12"}
+:::
+
+::: {.answer title="Your Turn 6.3"}
+**(a)** $X$ = gestational age (the predictor); $Y$ = birth weight (the outcome).
+
+**(b)** $r = 0.742$: a **strong positive** relationship. $R^2 = 0.551$:
+gestational age explains **55.1%** of the variation in birth weight.
+
+**(c)** $\widehat{\text{Birth weight}} = -3{,}410.5 + 172.4 \times \text{Gestational age}$.
+For each extra week of gestation, birth weight increases by **172.4 g** on
+average.
+
+**(d)** **Yes.** In the Gestational age row, Sig. $< 0.001 < 0.05$, and the
+95% CI for B (127.4 to 217.4) does **not include 0**.
+
+**(e)** **No.** The Constant is the predicted birth weight at a gestational
+age of 0 weeks, which is impossible and far outside the data, so it has no
+clinical meaning (a negative weight shows this clearly).
+
+**(f)** $\hat{Y} = -3{,}410.5 + 172.4(38) = -3{,}410.5 + 6{,}551.2 = \mathbf{3{,}140.7}$ g
+:::
+
 ---
 
 # Key Takeaways
@@ -793,6 +946,9 @@ $$\hat{Y} = 48.32 + 2.91 \times 28 = 48.32 + 81.48 = 129.8 \text{ mg/dL}$$
 | Test of the slope | $t = \dfrac{b_1}{SE_{b_1}}$ | $H_0: \beta_1 = 0$; $df = n - 2$; $F = t^2$ |
 
 : Formulas in this chapter {.striped}
+
+::: {.quiz steps="Quiz F9 | Lab 6.1: Simple linear regression | Quiz F10"}
+:::
 
 ---
 
@@ -891,4 +1047,7 @@ to summarizing it, to understanding distributions, making estimates,
 testing hypotheses, and finally modeling relationships between variables.
 
 These tools form the foundation of evidence-based practice in health science.
+:::
+
+::: {.solutions-here}
 :::

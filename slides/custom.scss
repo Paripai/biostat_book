@@ -63,3 +63,23 @@
 .slide-clear-button:active {
   color: red;
 }
+
+// Teaching-plan slides (Quiz / Lab markers, see slides.lua item 4)
+.reveal .slides section.plan-slide h2 {
+  color: #b4441e;
+  font-size: 1.9em;
+}
+.reveal .plan-flow {
+  margin-top: 0.8em;
+  font-size: 1.25em;
+}
+.reveal .plan-flow .plan-step {
+  display: flex;
+  align-items: baseline;
+  margin: 0.45em 0;
+}
+.reveal .plan-flow .plan-arrow {
+  color: #b4441e;
+  font-weight: bold;
+  margin-right: 0.3em;
+}

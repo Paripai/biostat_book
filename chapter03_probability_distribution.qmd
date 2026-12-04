@@ -192,6 +192,48 @@ From the cumulative frequency column, 8 of the 20 patients (40%) are aged
 50 years or younger, and 13 patients (65%) are aged 59 years or younger.
 :::
 
+## Your Turn 3.1: Constructing a Frequency Distribution Table
+
+The diastolic blood pressure (DBP, mmHg) of 20 patients at a clinic:
+
+$$72, 85, 68, 90, 77, 81, 64, 88, 79, 95,$$
+$$70, 83, 74, 62, 86, 78, 99, 80, 75, 84$$
+
+**(a)** Construct a frequency distribution table with **5 class intervals**.
+Include the frequency, relative frequency and cumulative frequency.
+
+**(b)** Which class has the most patients?
+
+**(c)** How many patients have DBP of 77 mmHg or lower?
+
+**(d)** Which class contains the median?
+
+::: {.workspace lines="12"}
+:::
+
+::: {.answer title="Your Turn 3.1"}
+**(a)** Range $= 99 - 62 = 37$. Class width $= \dfrac{37}{5} = 7.4 \rightarrow$
+round up to **8**. Starting from the minimum, 62:
+
+| DBP (mmHg) | Frequency ($f$) | Relative Frequency | Cumulative Frequency |
+|:-:|:-:|:-:|:-:|
+| 62--69 | 3 | 0.15 | 3 |
+| 70--77 | 5 | 0.25 | 8 |
+| 78--85 | 7 | 0.35 | 15 |
+| 86--93 | 3 | 0.15 | 18 |
+| 94--101 | 2 | 0.10 | 20 |
+| **Total** | **20** | **1.00** | |
+
+**(b)** **78--85 mmHg** (7 patients, 35%).
+
+**(c)** Read the cumulative frequency of the class that ends at 77:
+**8 patients**.
+
+**(d)** Half of 20 is 10. The first class whose cumulative frequency
+reaches 10 is **78--85 mmHg** (cumulative frequency 15), so the median is
+in this class.
+:::
+
 ---
 
 ## Visualizing Frequency Distributions
@@ -278,6 +320,55 @@ value falls in a range equals the **area under the curve** over that
 range, and the **total area is 1** (100%).
 
 The most important of these curves is the **normal distribution**.
+
+## Your Turn 3.2: Probability from a Frequency Table
+
+**(a)** The mode of delivery of 250 births at a hospital last year:
+
+| Mode of delivery | Frequency |
+|---|:-:|
+| Normal vaginal | 140 |
+| Caesarean section | 85 |
+| Vacuum extraction | 25 |
+| **Total** | **250** |
+
+One birth is selected at random. Find the probability that it was
+
+i. a Caesarean section;
+
+ii. a normal vaginal delivery **or** a vacuum extraction.
+
+**(b)** Use the DBP table in Your Turn 3.1. One of the 20 patients is
+selected at random. Find
+
+i. $P(\text{DBP} \leq 77)$;
+
+ii. $P(\text{DBP} \geq 86)$.
+
+::: {.workspace lines="8"}
+:::
+
+::: {.answer title="Your Turn 3.2"}
+**(a)**
+
+i. $P(\text{Caesarean}) = \dfrac{85}{250} = \mathbf{0.34}$
+
+ii. A birth cannot be both, so add:
+$P(\text{normal or vacuum}) = \dfrac{140}{250} + \dfrac{25}{250} = 0.56 + 0.10 = \mathbf{0.66}$
+
+**(b)**
+
+i. From the cumulative column, 8 patients have DBP of 77 or lower:
+$P(\text{DBP} \leq 77) = \dfrac{8}{20} = \mathbf{0.40}$
+
+ii. "At least 86" is the complement of "at most 85":
+$P(\text{DBP} \geq 86) = 1 - P(\text{DBP} \leq 85) = 1 - \dfrac{15}{20} = \mathbf{0.25}$
+:::
+
+---
+
+::: {.quiz steps="Quiz M5 | Lab 2: Descriptives, Frequencies, Explore | Quiz M6"}
+:::
 
 ---
 
@@ -431,6 +522,30 @@ Since 95% of values fall *within* 2 SD, the remaining 5% fall *outside*.
 By symmetry, **2.5%** fall above 153 mmHg and 2.5% fall below 97 mmHg.
 
 **Answer:** Approximately **2.5%** of adults have SBP above 153 mmHg.
+:::
+
+## Your Turn 3.3: Applying the Empirical Rule
+
+The birth weight of full-term babies follows a normal distribution with
+**mean = 3,200 g** and **SD = 400 g**.
+
+**(a)** Between what two weights do the **middle 68%** of babies fall?
+
+**(b)** Between what two weights do almost all (**99.7%**) babies fall?
+
+**(c)** What percentage of babies weigh **less than 2,400 g**?
+
+::: {.workspace lines="6"}
+:::
+
+::: {.answer title="Your Turn 3.3"}
+**(a)** $\mu \pm 1\sigma$: $3{,}200 - 400 = 2{,}800$ g to $3{,}200 + 400 = 3{,}600$ g.
+
+**(b)** $\mu \pm 3\sigma$: $3{,}200 - 3(400) = 2{,}000$ g to $3{,}200 + 3(400) = 4{,}400$ g.
+
+**(c)** $2{,}400 = 3{,}200 - 2(400)$, which is $\mu - 2\sigma$. 95% of babies
+are within 2 SD, so 5% are outside, half on each side: **2.5%** weigh less
+than 2,400 g.
 :::
 
 ---
@@ -653,6 +768,36 @@ $$= 0.8413 - 0.1587 = \mathbf{0.6826}$$
 consistent with the 68–95–99.7 rule.
 :::
 
+## Your Turn 3.4: Using Z-Scores and the Z-Table
+
+Total cholesterol of adults in a community is approximately normally
+distributed with **mean = 200 mg/dL** and **SD = 25 mg/dL**. For a randomly
+selected adult, find:
+
+**(a)** $P(X < 240)$
+
+**(b)** $P(X > 170)$
+
+**(c)** $P(180 < X < 230)$
+
+::: {.workspace lines="10"}
+:::
+
+::: {.answer title="Your Turn 3.4"}
+**(a)** $z = \dfrac{240 - 200}{25} = 1.60$, so
+$P(X < 240) = P(Z < 1.60) = \mathbf{0.9452}$
+
+**(b)** $z = \dfrac{170 - 200}{25} = -1.20$.
+By symmetry, $P(Z < -1.20) = 1 - 0.8849 = 0.1151$, so
+$$P(X > 170) = 1 - P(Z < -1.20) = 1 - 0.1151 = \mathbf{0.8849}$$
+
+**(c)** $z_1 = \dfrac{180 - 200}{25} = -0.80$ and $z_2 = \dfrac{230 - 200}{25} = 1.20$.
+By symmetry, $P(Z < -0.80) = 1 - 0.7881 = 0.2119$, so
+$$P(180 < X < 230) = P(Z < 1.20) - P(Z < -0.80) = 0.8849 - 0.2119 = \mathbf{0.6730}$$
+
+About 67% of adults have cholesterol between 180 and 230 mg/dL.
+:::
+
 ---
 
 
@@ -708,6 +853,25 @@ SPSS rounds probabilities to 3 decimals. A value shown as **.000** means
 less than .0005, **not zero** — report it as $p < .001$.
 :::
 
+## Your Turn 3.5: From a Percentage Back to a Value
+
+Use the birth weights in Your Turn 3.3 (mean = 3,200 g, SD = 400 g).
+
+**(a)** Below what weight do the lightest **10%** of babies fall?
+
+**(b)** What weight is the **95th percentile**?
+
+::: {.workspace lines="6"}
+:::
+
+::: {.answer title="Your Turn 3.5"}
+**(a)** Area to the left = 0.10. By symmetry, $z_{0.10} = -z_{0.90} = -1.28$.
+$$x = \mu + z\sigma = 3{,}200 + (-1.28)(400) = \mathbf{2{,}688} \text{ g}$$
+
+**(b)** Area to the left = 0.95, so $z_{0.95} = 1.645$.
+$$x = 3{,}200 + 1.645(400) = \mathbf{3{,}858} \text{ g}$$
+:::
+
 ---
 
 # Key Takeaways
@@ -753,6 +917,9 @@ less than .0005, **not zero** — report it as $p < .001$.
 | At least $k$ | $1 - P(\text{at most the value below } k)$ | Use the cumulative column |
 
 : Formulas in this chapter {.striped}
+
+::: {.quiz steps="Quiz M7 | Lab 3: checking normality (Explore), CDF.NORMAL and IDF.NORMAL | Quiz M8"}
+:::
 
 ---
 
@@ -824,4 +991,7 @@ based on this distribution?
 **Chapter 4: Estimation** — Using what we know about the normal distribution,
 we will learn how to estimate population parameters from sample data
 and construct **confidence intervals** that quantify our uncertainty.
+:::
+
+::: {.solutions-here}
 :::
