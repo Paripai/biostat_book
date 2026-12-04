@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Introduction to Biostatistics",
     "section": "",
-    "text": "Preface\nThis book is an introduction to biostatistics for first-year health science students. It covers data types, summarization, probability distributions, estimation, hypothesis testing, and an introduction to statistical modeling.\nAll examples use health and clinical contexts.",
+    "text": "Preface\nThis book is an introduction to biostatistics for first-year health science students. It covers data types, summarization, probability distributions, estimation, hypothesis testing, and an introduction to statistical modeling.\nAll examples use health and clinical contexts. ## How to use this book {.unnumbered}\nEach Example in a chapter is followed by a Your Turn: a similar problem for you to solve yourself before looking at the answer.\n\nOn the web, the solution is hidden in a box. Try the problem first, then click the box to check your work.\nIn the PDF, each Your Turn has space to write your solution, and the solutions are at the end of the chapter, under Solutions to Your Turn.\n\nThe Exercises at the end of each chapter are extra practice.",
     "crumbs": [
       "Preface"
     ]
@@ -70,6 +70,16 @@
     ]
   },
   {
+    "objectID": "chapter01_data_in_health_science.html#your-turn-1.1-classify-each-variable",
+    "href": "chapter01_data_in_health_science.html#your-turn-1.1-classify-each-variable",
+    "title": "Data in Health Science",
+    "section": "Your Turn 1.1: Classify Each Variable",
+    "text": "Your Turn 1.1: Classify Each Variable\nA nurse in an intensive care unit (ICU) records the following for every patient admitted:\n\n\n\n\n\n\n\nVariable\nRecorded Values\n\n\n\n\nHospital number (HN)\n6501234, 6501235, …\n\n\nHealth insurance scheme\nUniversal coverage, Social security, Civil servant\n\n\nLevel of consciousness\nAlert, Drowsy, Stuporous, Comatose\n\n\nRespiratory rate\n18, 22, 28, … (breaths per minute)\n\n\nOxygen saturation (SpO2)\n94.5, 97.0, 99.0, … (%)\n\n\nNumber of pressure ulcers\n0, 1, 2, …\n\n\nSatisfaction with care\n1 = very dissatisfied, …, 5 = very satisfied\n\n\n\nClassify each variable as nominal, ordinal, discrete or continuous, and give a short reason.\n\n\n\n\n\n\nTipSolution: Your Turn 1.1\n\n\n\n\n\n\n\n\n\n\n\n\n\nVariable\nData Type\nReason\n\n\n\n\nHospital number\nIdentifier, not analyzed\nJust a label for each patient\n\n\nInsurance scheme\nCategorical: Nominal\nThree categories with no order\n\n\nLevel of consciousness\nCategorical: Ordinal\nCategories with a clear order (alert to comatose)\n\n\nRespiratory rate\nNumerical: Discrete\nCounted breaths, whole numbers only\n\n\nSpO2\nNumerical: Continuous\nMeasured, can take decimal values\n\n\nNumber of pressure ulcers\nNumerical: Discrete\nCounted, whole numbers only\n\n\nSatisfaction (1–5)\nCategorical: Ordinal\nThe numbers are codes for ordered categories; the gaps between them are not equal",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Data in Health Science</span>"
+    ]
+  },
+  {
     "objectID": "chapter01_data_in_health_science.html#population",
     "href": "chapter01_data_in_health_science.html#population",
     "title": "Data in Health Science",
@@ -120,6 +130,16 @@
     ]
   },
   {
+    "objectID": "chapter01_data_in_health_science.html#your-turn-1.2-population-sample-parameter-or-statistic",
+    "href": "chapter01_data_in_health_science.html#your-turn-1.2-population-sample-parameter-or-statistic",
+    "title": "Data in Health Science",
+    "section": "Your Turn 1.2: Population, Sample, Parameter or Statistic?",
+    "text": "Your Turn 1.2: Population, Sample, Parameter or Statistic?\nA district hospital has 850 registered patients with hypertension. A nurse randomly selects 40 of them and measures each patient’s systolic blood pressure (SBP) and records whether the patient smokes. Patient no. 12 has an SBP of 152 mmHg. The mean SBP of the 40 patients is 138.6 mmHg.\nChoose from: population, sample, parameter, statistic, variable, observation.\n(a) All 850 registered patients with hypertension are the ________.\n(b) The 40 selected patients are the ________.\n(c) SBP is a ________, and smoking status is also a ________.\n(d) “152 mmHg”, recorded for patient no. 12, is an ________.\n(e) The mean SBP of all 850 patients (unknown) is a ________.\n(f) The value 138.6 mmHg is a ________.\n\n\n\n\n\n\nTipSolution: Your Turn 1.2\n\n\n\n\n\n(a) population: the whole group the nurse wants to know about.\n(b) sample: a subset selected from the population.\n(c) variable (both): characteristics that are measured or recorded for each patient.\n(d) observation: one recorded value for one individual.\n(e) parameter: a numerical summary of the population.\n(f) statistic: a numerical summary calculated from the sample; it is used to estimate the parameter in (e).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Data in Health Science</span>"
+    ]
+  },
+  {
     "objectID": "chapter02_data_summarization.html",
     "href": "chapter02_data_summarization.html",
     "title": "Data Summarization",
@@ -140,6 +160,16 @@
     ]
   },
   {
+    "objectID": "chapter02_data_summarization.html#your-turn-2.1-mean-median-and-mode",
+    "href": "chapter02_data_summarization.html#your-turn-2.1-mean-median-and-mode",
+    "title": "Data Summarization",
+    "section": "Your Turn 2.1: Mean, Median and Mode",
+    "text": "Your Turn 2.1: Mean, Median and Mode\nA nurse records the time (minutes) taken to answer 10 call lights on a ward:\n\\[4, \\; 7, \\; 3, \\; 5, \\; 12, \\; 5, \\; 6, \\; 4, \\; 5, \\; 9\\]\n(a) Find the mean.\n(b) Find the median.\n(c) Find the mode.\n(d) Which measure would you report as the typical response time, and why?\n\n\n\n\n\n\nTipSolution: Your Turn 2.1\n\n\n\n\n\nIn order: \\(3, \\; 4, \\; 4, \\; 5, \\; 5, \\; 5, \\; 6, \\; 7, \\; 9, \\; 12\\)\n(a) \\(\\bar{x} = \\dfrac{3+4+4+5+5+5+6+7+9+12}{10} = \\dfrac{60}{10} = \\mathbf{6.0}\\) minutes\n(b) \\(n = 10\\) (even), so the median is the average of the 5th and 6th values: \\(\\dfrac{5 + 5}{2} = \\mathbf{5}\\) minutes\n(c) 5 appears three times, more than any other value: mode = 5 minutes\n(d) The median (5 minutes). The long wait of 12 minutes pulls the mean (6.0) above most of the values, so the data are skewed to the right.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data Summarization</span>"
+    ]
+  },
+  {
     "objectID": "chapter02_data_summarization.html#measures-of-variability",
     "href": "chapter02_data_summarization.html#measures-of-variability",
     "title": "Data Summarization",
@@ -155,6 +185,16 @@
     "title": "Data Summarization",
     "section": "Example 1: Calculating Mean, Median, and SD",
     "text": "Example 1: Calculating Mean, Median, and SD\nA health worker records the resting heart rate (beats per minute) of 9 patients:\n\\[72, \\; 68, \\; 85, \\; 74, \\; 90, \\; 68, \\; 78, \\; 72, \\; 110\\]\nCalculate the (a) mean, (b) median, and (c) standard deviation.\n\n\n\n\n\n\nTipSolution\n\n\n\nStep 1 — Arrange data in order:\n\\[68, \\; 68, \\; 72, \\; 72, \\; 74, \\; 78, \\; 85, \\; 90, \\; 110\\]\n\n(a) Mean:\n\\[\\bar{x} = \\frac{68+68+72+72+74+78+85+90+110}{9} = \\frac{717}{9} = 79.7 \\text{ bpm}\\]\n\n(b) Median:\n\\(n = 9\\) (odd), so median is at position \\(\\dfrac{9+1}{2} = 5\\)th value.\nCounting from the ordered list: the 5th value = 74 bpm\nNotice that the median (74) is lower than the mean (79.7) because the unusually high value of 110 pulls the mean upward.\n\n(c) Standard Deviation:\nMake a table with \\(x\\) and \\(x^2\\), and add up each column:\n\n\n\n\nTable 3.3: Column totals for the standard deviation\n\n\n\n\n\n\nPatient\nHeart rate x\nx^2\n\n\n\n\nPatient 1\n68\n4,624\n\n\nPatient 2\n68\n4,624\n\n\nPatient 3\n72\n5,184\n\n\nPatient 4\n72\n5,184\n\n\nPatient 5\n74\n5,476\n\n\nPatient 6\n78\n6,084\n\n\nPatient 7\n85\n7,225\n\n\nPatient 8\n90\n8,100\n\n\nPatient 9\n110\n12,100\n\n\nTotal\n717\n58,601\n\n\n\n\n\n\n\n\nWith \\(n = 9\\): \\(\\sum x = 717\\) and \\(\\sum x^2 = 58{,}601\\).\n\\[n\\sum x^2 - \\left(\\sum x\\right)^2 = 9(58{,}601) - 717^2\n  = 527{,}409 - 514{,}089 = 13{,}320\\]\n\\[s^2 = \\frac{13{,}320}{9(9 - 1)} = \\frac{13{,}320}{72} = 185\\]\n\\[s = \\sqrt{185} = 13.60 \\text{ bpm}\\]\nInterpretation: The average heart rate is 79.7 ± 13.6 bpm. The relatively large SD reflects the wide spread, largely influenced by the patient with 110 bpm.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data Summarization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter02_data_summarization.html#your-turn-2.2-range-variance-and-sd",
+    "href": "chapter02_data_summarization.html#your-turn-2.2-range-variance-and-sd",
+    "title": "Data Summarization",
+    "section": "Your Turn 2.2: Range, Variance and SD",
+    "text": "Your Turn 2.2: Range, Variance and SD\nThe weight gain (kg) during pregnancy of 6 women was recorded:\n\\[10, \\; 12, \\; 14, \\; 9, \\; 15, \\; 12\\]\n(a) Find the mean and the median.\n(b) Find the range.\n(c) Complete the table, then use the computational formula to find the sample variance \\(s^2\\) and the standard deviation \\(s\\).\n\n\n\n\\(x\\)\n10\n12\n14\n9\n15\n12\nTotal\n\n\n\n\n\\(x^2\\)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTipSolution: Your Turn 2.2\n\n\n\n\n\n(a) \\(\\bar{x} = \\dfrac{72}{6} = \\mathbf{12}\\) kg. In order: 9, 10, 12, 12, 14, 15; \\(n = 6\\) (even), so median \\(= \\dfrac{12 + 12}{2} = \\mathbf{12}\\) kg.\n(b) Range \\(= 15 - 9 = \\mathbf{6}\\) kg\n(c)\n\n\n\n\\(x\\)\n10\n12\n14\n9\n15\n12\n72\n\n\n\n\n\\(x^2\\)\n100\n144\n196\n81\n225\n144\n890\n\n\n\n\\[n\\sum x^2 - \\left(\\sum x\\right)^2 = 6(890) - 72^2 = 5{,}340 - 5{,}184 = 156\\]\n\\[s^2 = \\frac{156}{6(6-1)} = \\frac{156}{30} = \\mathbf{5.20} \\text{ kg}^2\n\\qquad s = \\sqrt{5.20} = \\mathbf{2.28} \\text{ kg}\\]\nThe women gained 12 ± 2.28 kg on average.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data Summarization</span>"
     ]
@@ -190,6 +230,16 @@
     ]
   },
   {
+    "objectID": "chapter02_data_summarization.html#your-turn-2.3-quartiles-outliers-and-the-box-plot",
+    "href": "chapter02_data_summarization.html#your-turn-2.3-quartiles-outliers-and-the-box-plot",
+    "title": "Data Summarization",
+    "section": "Your Turn 2.3: Quartiles, Outliers and the Box Plot",
+    "text": "Your Turn 2.3: Quartiles, Outliers and the Box Plot\nLength of stay (days) after hip surgery of 12 patients, already in order:\n\\[4, \\; 5, \\; 5, \\; 6, \\; 7, \\; 7, \\; 8, \\; 9, \\; 10, \\; 11, \\; 13, \\; 25\\]\n(a) Find \\(Q_1\\), the median and \\(Q_3\\). Show each position.\n(b) Find the IQR.\n(c) Find the lower and upper fences. Is there an outlier?\n(d) Sketch the box plot. Where do the whiskers end?\n(e) Is the distribution symmetric, right-skewed or left-skewed? Give a reason.\n\n\n\n\n\n\nTipSolution: Your Turn 2.3\n\n\n\n\n\n(a)\n\n\\(Q_1\\): position \\(0.25(12+1) = 3.25\\), so \\(Q_1 = 5 + 0.25(6 - 5) = \\mathbf{5.25}\\) days\nMedian: position \\(0.50(12+1) = 6.5\\), so median \\(= \\dfrac{7 + 8}{2} = \\mathbf{7.5}\\) days\n\\(Q_3\\): position \\(0.75(12+1) = 9.75\\), so \\(Q_3 = 10 + 0.75(11 - 10) = \\mathbf{10.75}\\) days\n\n(b) IQR \\(= 10.75 - 5.25 = \\mathbf{5.5}\\) days\n(c) \\(1.5 \\times \\text{IQR} = 8.25\\)\n\nLower fence \\(= 5.25 - 8.25 = -3\\) days\nUpper fence \\(= 10.75 + 8.25 = 19\\) days\n\n25 days is above 19, so it is an outlier. No value is below \\(-3\\).\n(d) The box runs from 5.25 to 10.75 with a line at the median 7.5. The lower whisker ends at the smallest value, 4; the upper whisker ends at the largest value that is not an outlier, 13. The value 25 is drawn as a separate circle.\n(e) Right-skewed. \\(\\text{median} - Q_1 = 2.25\\) is smaller than \\(Q_3 - \\text{median} = 3.25\\), the outlier is on the right, and the mean (\\(110/12 = 9.17\\)) is larger than the median (7.5).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data Summarization</span>"
+    ]
+  },
+  {
     "objectID": "chapter02_data_summarization.html#choosing-the-right-chart",
     "href": "chapter02_data_summarization.html#choosing-the-right-chart",
     "title": "Data Summarization",
@@ -205,6 +255,16 @@
     "title": "Data Summarization",
     "section": "Example 2: Choosing the Right Summary and Chart",
     "text": "Example 2: Choosing the Right Summary and Chart\nA hospital administrator records the diagnosis of 200 patients admitted last month and wants to summarize the data. A researcher records the length of stay (days) for the same 200 patients.\n\n\n\n\n\n\nTipSolution\n\n\n\n\n\n\n\n\n\n\n\n\nVariable\nData Type\nBest Summary Measure\nBest Chart\n\n\n\n\nDiagnosis\nCategorical – Nominal\nMode (most common diagnosis)\nBar Chart\n\n\nLength of stay\nNumerical – Continuous (likely skewed)\nMedian + IQR\nBox Plot or Histogram\n\n\n\nWhy median for length of stay? Hospital stays are almost always right-skewed — most patients stay a few days, but a small number may stay for weeks or months. These long-stay patients would pull the mean upward, making it misleading. The median better represents the “typical” patient.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data Summarization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter02_data_summarization.html#your-turn-2.4-choosing-the-summary-and-the-chart",
+    "href": "chapter02_data_summarization.html#your-turn-2.4-choosing-the-summary-and-the-chart",
+    "title": "Data Summarization",
+    "section": "Your Turn 2.4: Choosing the Summary and the Chart",
+    "text": "Your Turn 2.4: Choosing the Summary and the Chart\nFor each variable, choose the best summary measure and the best chart.\n(a) The ward (Medical, Surgical, Paediatric) of 300 patients admitted last month.\n(b) Pain level (None, Mild, Moderate, Severe) of 80 patients after surgery.\n(c) Fasting blood sugar (mg/dL) of 150 adults at a health check-up; the histogram is roughly symmetric.\n(d) Days to wound healing, compared between two types of dressing; a few wounds took much longer to heal.\n\n\n\n\n\n\nTipSolution: Your Turn 2.4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nVariable\nData Type\nBest Summary\nBest Chart\n\n\n\n\na. Ward\nCategorical: Nominal\nMode\nBar chart\n\n\nb. Pain level\nCategorical: Ordinal\nMedian (or mode)\nBar chart\n\n\nc. Fasting blood sugar\nNumerical: Continuous, symmetric\nMean and SD\nHistogram\n\n\nd. Days to healing\nNumerical, right-skewed\nMedian and IQR\nBox plot, one box per dressing",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data Summarization</span>"
     ]
@@ -270,6 +330,16 @@
     ]
   },
   {
+    "objectID": "chapter03_probability_distribution.html#your-turn-3.1-constructing-a-frequency-distribution-table",
+    "href": "chapter03_probability_distribution.html#your-turn-3.1-constructing-a-frequency-distribution-table",
+    "title": "Random Variable and Probability Distribution",
+    "section": "Your Turn 3.1: Constructing a Frequency Distribution Table",
+    "text": "Your Turn 3.1: Constructing a Frequency Distribution Table\nThe diastolic blood pressure (DBP, mmHg) of 20 patients at a clinic:\n\\[72, 85, 68, 90, 77, 81, 64, 88, 79, 95,\\] \\[70, 83, 74, 62, 86, 78, 99, 80, 75, 84\\]\n(a) Construct a frequency distribution table with 5 class intervals. Include the frequency, relative frequency and cumulative frequency.\n(b) Which class has the most patients?\n(c) How many patients have DBP of 77 mmHg or lower?\n(d) Which class contains the median?\n\n\n\n\n\n\nTipSolution: Your Turn 3.1\n\n\n\n\n\n(a) Range \\(= 99 - 62 = 37\\). Class width \\(= \\dfrac{37}{5} = 7.4 \\rightarrow\\) round up to 8. Starting from the minimum, 62:\n\n\n\n\n\n\n\n\n\nDBP (mmHg)\nFrequency (\\(f\\))\nRelative Frequency\nCumulative Frequency\n\n\n\n\n62–69\n3\n0.15\n3\n\n\n70–77\n5\n0.25\n8\n\n\n78–85\n7\n0.35\n15\n\n\n86–93\n3\n0.15\n18\n\n\n94–101\n2\n0.10\n20\n\n\nTotal\n20\n1.00\n\n\n\n\n(b) 78–85 mmHg (7 patients, 35%).\n(c) Read the cumulative frequency of the class that ends at 77: 8 patients.\n(d) Half of 20 is 10. The first class whose cumulative frequency reaches 10 is 78–85 mmHg (cumulative frequency 15), so the median is in this class.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
+    ]
+  },
+  {
     "objectID": "chapter03_probability_distribution.html#visualizing-frequency-distributions",
     "href": "chapter03_probability_distribution.html#visualizing-frequency-distributions",
     "title": "Random Variable and Probability Distribution",
@@ -295,6 +365,16 @@
     "title": "Random Variable and Probability Distribution",
     "section": "Random Variable",
     "text": "Random Variable\nA random variable is a variable whose value depends on chance — we do not know its value until we select an individual and measure it.\n\nExample: “The systolic blood pressure of a randomly selected patient” is a random variable. Before we choose the patient, we cannot say what the value will be, but we can say which values are more likely.\n\nRandom variables follow the same classification as data in Chapter 1:\n\n\n\n\n\n\n\n\nRandom variable\nExample\nProbabilities are shown as\n\n\n\n\nDiscrete\nNumber of falls on a ward per month\nA bar for each possible count\n\n\nContinuous\nSystolic blood pressure\nThe area under a smooth curve\n\n\n\nA probability distribution lists all possible values of a random variable and how likely each one is.\nFor a continuous random variable, imagine collecting more and more patients and making the class intervals of the histogram narrower and narrower: the bars smooth out into a curve. The probability that a value falls in a range equals the area under the curve over that range, and the total area is 1 (100%).\nThe most important of these curves is the normal distribution.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
+    ]
+  },
+  {
+    "objectID": "chapter03_probability_distribution.html#your-turn-3.2-probability-from-a-frequency-table",
+    "href": "chapter03_probability_distribution.html#your-turn-3.2-probability-from-a-frequency-table",
+    "title": "Random Variable and Probability Distribution",
+    "section": "Your Turn 3.2: Probability from a Frequency Table",
+    "text": "Your Turn 3.2: Probability from a Frequency Table\n(a) The mode of delivery of 250 births at a hospital last year:\n\n\n\nMode of delivery\nFrequency\n\n\n\n\nNormal vaginal\n140\n\n\nCaesarean section\n85\n\n\nVacuum extraction\n25\n\n\nTotal\n250\n\n\n\nOne birth is selected at random. Find the probability that it was\n\na Caesarean section;\na normal vaginal delivery or a vacuum extraction.\n\n(b) Use the DBP table in Your Turn 3.1. One of the 20 patients is selected at random. Find\n\n\\(P(\\text{DBP} \\leq 77)\\);\n\\(P(\\text{DBP} \\geq 86)\\).\n\n\n\n\n\n\n\nTipSolution: Your Turn 3.2\n\n\n\n\n\n(a)\n\n\\(P(\\text{Caesarean}) = \\dfrac{85}{250} = \\mathbf{0.34}\\)\nA birth cannot be both, so add: \\(P(\\text{normal or vacuum}) = \\dfrac{140}{250} + \\dfrac{25}{250} = 0.56 + 0.10 = \\mathbf{0.66}\\)\n\n(b)\n\nFrom the cumulative column, 8 patients have DBP of 77 or lower: \\(P(\\text{DBP} \\leq 77) = \\dfrac{8}{20} = \\mathbf{0.40}\\)\n“At least 86” is the complement of “at most 85”: \\(P(\\text{DBP} \\geq 86) = 1 - P(\\text{DBP} \\leq 85) = 1 - \\dfrac{15}{20} = \\mathbf{0.25}\\)",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
     ]
@@ -340,6 +420,16 @@
     ]
   },
   {
+    "objectID": "chapter03_probability_distribution.html#your-turn-3.3-applying-the-empirical-rule",
+    "href": "chapter03_probability_distribution.html#your-turn-3.3-applying-the-empirical-rule",
+    "title": "Random Variable and Probability Distribution",
+    "section": "Your Turn 3.3: Applying the Empirical Rule",
+    "text": "Your Turn 3.3: Applying the Empirical Rule\nThe birth weight of full-term babies follows a normal distribution with mean = 3,200 g and SD = 400 g.\n(a) Between what two weights do the middle 68% of babies fall?\n(b) Between what two weights do almost all (99.7%) babies fall?\n(c) What percentage of babies weigh less than 2,400 g?\n\n\n\n\n\n\nTipSolution: Your Turn 3.3\n\n\n\n\n\n(a) \\(\\mu \\pm 1\\sigma\\): \\(3{,}200 - 400 = 2{,}800\\) g to \\(3{,}200 + 400 = 3{,}600\\) g.\n(b) \\(\\mu \\pm 3\\sigma\\): \\(3{,}200 - 3(400) = 2{,}000\\) g to \\(3{,}200 + 3(400) = 4{,}400\\) g.\n(c) \\(2{,}400 = 3{,}200 - 2(400)\\), which is \\(\\mu - 2\\sigma\\). 95% of babies are within 2 SD, so 5% are outside, half on each side: 2.5% weigh less than 2,400 g.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
+    ]
+  },
+  {
     "objectID": "chapter03_probability_distribution.html#the-standard-normal-distribution-and-z-score",
     "href": "chapter03_probability_distribution.html#the-standard-normal-distribution-and-z-score",
     "title": "Random Variable and Probability Distribution",
@@ -360,6 +450,16 @@
     ]
   },
   {
+    "objectID": "chapter03_probability_distribution.html#your-turn-3.4-using-z-scores-and-the-z-table",
+    "href": "chapter03_probability_distribution.html#your-turn-3.4-using-z-scores-and-the-z-table",
+    "title": "Random Variable and Probability Distribution",
+    "section": "Your Turn 3.4: Using Z-Scores and the Z-Table",
+    "text": "Your Turn 3.4: Using Z-Scores and the Z-Table\nTotal cholesterol of adults in a community is approximately normally distributed with mean = 200 mg/dL and SD = 25 mg/dL. For a randomly selected adult, find:\n(a) \\(P(X &lt; 240)\\)\n(b) \\(P(X &gt; 170)\\)\n(c) \\(P(180 &lt; X &lt; 230)\\)\n\n\n\n\n\n\nTipSolution: Your Turn 3.4\n\n\n\n\n\n(a) \\(z = \\dfrac{240 - 200}{25} = 1.60\\), so \\(P(X &lt; 240) = P(Z &lt; 1.60) = \\mathbf{0.9452}\\)\n(b) \\(z = \\dfrac{170 - 200}{25} = -1.20\\). By symmetry, \\(P(Z &lt; -1.20) = 1 - 0.8849 = 0.1151\\), so \\[P(X &gt; 170) = 1 - P(Z &lt; -1.20) = 1 - 0.1151 = \\mathbf{0.8849}\\]\n(c) \\(z_1 = \\dfrac{180 - 200}{25} = -0.80\\) and \\(z_2 = \\dfrac{230 - 200}{25} = 1.20\\). By symmetry, \\(P(Z &lt; -0.80) = 1 - 0.7881 = 0.2119\\), so \\[P(180 &lt; X &lt; 230) = P(Z &lt; 1.20) - P(Z &lt; -0.80) = 0.8849 - 0.2119 = \\mathbf{0.6730}\\]\nAbout 67% of adults have cholesterol between 180 and 230 mg/dL.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
+    ]
+  },
+  {
     "objectID": "chapter03_probability_distribution.html#reading-the-z-table-backwards-from-an-area-to-z",
     "href": "chapter03_probability_distribution.html#reading-the-z-table-backwards-from-an-area-to-z",
     "title": "Random Variable and Probability Distribution",
@@ -375,6 +475,16 @@
     "title": "Random Variable and Probability Distribution",
     "section": "Example 4: From a Percentage Back to a Value",
     "text": "Example 4: From a Percentage Back to a Value\nThe hemoglobin level of healthy adult women is approximately normally distributed with mean = 13.5 g/dL and SD = 1.0 g/dL.\n(a) Below what hemoglobin level do the lowest 5% of women fall?\n(b) What hemoglobin level is the 90th percentile?\n\n\n\n\n\n\nTipSolution\n\n\n\n(a) Area to the left = 0.05, so \\(z_{0.05} = -1.645\\).\n\\[x = \\mu + z\\sigma = 13.5 + (-1.645)(1.0) = \\mathbf{11.86} \\text{ g/dL}\\]\nThe lowest 5% of healthy women have hemoglobin below about 11.9 g/dL (close to the 12 g/dL commonly used to define anemia in women).\n(b) Area to the left = 0.90, so \\(z_{0.90} = 1.28\\).\n\\[x = 13.5 + 1.28(1.0) = \\mathbf{14.78} \\text{ g/dL}\\]\n\n\n\n\n\n\n\n\nNoteThe Same Calculations in SPSS\n\n\n\nIn Transform \\(\\rightarrow\\) Compute Variable:\n\nCDF.NORMAL(x, mean, sd) \\(= P(X &lt; x)\\), the area to the left of \\(x\\). For an area to the right, use \\(1 -\\) CDF.NORMAL(x, mean, sd).\nIDF.NORMAL(p, mean, sd) does the reverse: the value with area \\(p\\) to its left, e.g. IDF.NORMAL(0.05, 13.5, 1) \\(= 11.86\\).\n\nSPSS rounds probabilities to 3 decimals. A value shown as .000 means less than .0005, not zero — report it as \\(p &lt; .001\\).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
+    ]
+  },
+  {
+    "objectID": "chapter03_probability_distribution.html#your-turn-3.5-from-a-percentage-back-to-a-value",
+    "href": "chapter03_probability_distribution.html#your-turn-3.5-from-a-percentage-back-to-a-value",
+    "title": "Random Variable and Probability Distribution",
+    "section": "Your Turn 3.5: From a Percentage Back to a Value",
+    "text": "Your Turn 3.5: From a Percentage Back to a Value\nUse the birth weights in Your Turn 3.3 (mean = 3,200 g, SD = 400 g).\n(a) Below what weight do the lightest 10% of babies fall?\n(b) What weight is the 95th percentile?\n\n\n\n\n\n\nTipSolution: Your Turn 3.5\n\n\n\n\n\n(a) Area to the left = 0.10. By symmetry, \\(z_{0.10} = -z_{0.90} = -1.28\\). \\[x = \\mu + z\\sigma = 3{,}200 + (-1.28)(400) = \\mathbf{2{,}688} \\text{ g}\\]\n(b) Area to the left = 0.95, so \\(z_{0.95} = 1.645\\). \\[x = 3{,}200 + 1.645(400) = \\mathbf{3{,}858} \\text{ g}\\]",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random Variable and Probability Distribution</span>"
     ]
@@ -480,11 +590,31 @@
     ]
   },
   {
+    "objectID": "chapter04_estimation.html#your-turn-4.1-95-ci-for-a-mean",
+    "href": "chapter04_estimation.html#your-turn-4.1-95-ci-for-a-mean",
+    "title": "Estimation",
+    "section": "Your Turn 4.1: 95% CI for a Mean",
+    "text": "Your Turn 4.1: 95% CI for a Mean\n(a) \\(\\sigma\\) known. A random sample of 49 nursing-home residents has a mean systolic blood pressure of \\(\\bar{x} = 138.0\\) mmHg. From many previous studies, \\(\\sigma = 14\\) mmHg. Construct a 95% confidence interval for the population mean.\n(b) \\(\\sigma\\) unknown. The haemoglobin of a random sample of 16 pregnant women has \\(\\bar{x} = 11.6\\) g/dL and \\(s = 1.2\\) g/dL. Haemoglobin is approximately normally distributed. Construct a 95% confidence interval for the population mean.\n(c) Interpret the interval in (b).\n(d) If a 90% interval were built from the data in (b), would it be wider or narrower? Why?\n\n\n\n\n\n\nTipSolution: Your Turn 4.1\n\n\n\n\n\n(a) \\(\\sigma\\) is known, so use \\(z_{0.975} = 1.96\\). \\[SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{14}{\\sqrt{49}} = \\frac{14}{7} = 2.00\\] \\[138.0 \\pm 1.96 \\times 2.00 = 138.0 \\pm 3.92\\] \\[\\textbf{95\\% CI: } (134.08, \\; 141.92) \\text{ mmHg}\\]\n(b) \\(\\sigma\\) is unknown, so use \\(t\\) with \\(df = 16 - 1 = 15\\): \\(t_{0.975,\\,15} = 2.131\\). \\[SE = \\frac{s}{\\sqrt{n}} = \\frac{1.2}{\\sqrt{16}} = \\frac{1.2}{4} = 0.30\\] \\[11.6 \\pm 2.131 \\times 0.30 = 11.6 \\pm 0.64\\] \\[\\textbf{95\\% CI: } (10.96, \\; 12.24) \\text{ g/dL}\\]\n(c) We are 95% confident that the true mean haemoglobin of all pregnant women in this population is between 10.96 and 12.24 g/dL. (It does not mean that 95% of the women have haemoglobin in this range.)\n(d) Narrower. A lower confidence level uses a smaller critical value (\\(t_{0.95,\\,15} = 1.753\\) instead of 2.131), so the margin of error is smaller.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Estimation</span>"
+    ]
+  },
+  {
     "objectID": "chapter04_estimation.html#example-3-95-ci-for-a-proportion",
     "href": "chapter04_estimation.html#example-3-95-ci-for-a-proportion",
     "title": "Estimation",
     "section": "Example 3: 95% CI for a Proportion",
     "text": "Example 3: 95% CI for a Proportion\nIn a survey of 200 adults, 68 were found to have hypertension.\nConstruct a 95% confidence interval for the true prevalence of hypertension in this population.\n\n\n\n\n\n\nTipSolution\n\n\n\nGiven: \\(n = 200\\), \\(x = 68\\)\nStep 1 — Sample proportion: \\[\\hat{p} = \\frac{68}{200} = 0.34 \\quad (34\\%)\\]\nStep 2 — Check validity: \\[n\\hat{p} = 200 \\times 0.34 = 68 \\geq 5 \\checkmark\\] \\[n(1-\\hat{p}) = 200 \\times 0.66 = 132 \\geq 5 \\checkmark\\]\nStep 3 — Standard Error: \\[SE = \\sqrt{\\frac{0.34 \\times 0.66}{200}} = \\sqrt{\\frac{0.2244}{200}} = \\sqrt{0.001122} = 0.0335\\]\nStep 4 — Confidence Interval (using \\(z_{0.975} = 1.96\\)): \\[0.34 \\pm 1.96 \\times 0.0335 = 0.34 \\pm 0.066\\]\n\\[\\textbf{95\\% CI: } (0.274, \\; 0.406) \\quad \\text{or} \\quad (27.4\\%, \\; 40.6\\%)\\]\nInterpretation: We are 95% confident that the true prevalence of hypertension in this population is between 27.4% and 40.6%.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Estimation</span>"
+    ]
+  },
+  {
+    "objectID": "chapter04_estimation.html#your-turn-4.2-95-ci-for-a-proportion",
+    "href": "chapter04_estimation.html#your-turn-4.2-95-ci-for-a-proportion",
+    "title": "Estimation",
+    "section": "Your Turn 4.2: 95% CI for a Proportion",
+    "text": "Your Turn 4.2: 95% CI for a Proportion\nIn a survey of 250 mothers, 165 were exclusively breastfeeding at 6 weeks after birth.\n(a) Find \\(\\hat{p}\\) and check that the formula is valid.\n(b) Construct a 95% confidence interval for the true proportion.\n(c) Interpret the interval.\n\n\n\n\n\n\nTipSolution: Your Turn 4.2\n\n\n\n\n\n(a) \\(\\hat{p} = \\dfrac{165}{250} = 0.66\\)\n\\(n\\hat{p} = 250 \\times 0.66 = 165 \\geq 5\\) and \\(n(1 - \\hat{p}) = 250 \\times 0.34 = 85 \\geq 5\\), so the formula is valid.\n(b) \\[SE = \\sqrt{\\frac{0.66 \\times 0.34}{250}} = \\sqrt{\\frac{0.2244}{250}} = \\sqrt{0.0008976} = 0.0300\\] \\[0.66 \\pm 1.96 \\times 0.0300 = 0.66 \\pm 0.059\\] \\[\\textbf{95\\% CI: } (0.601, \\; 0.719) \\quad \\text{or} \\quad (60.1\\%, \\; 71.9\\%)\\]\n(c) We are 95% confident that between 60.1% and 71.9% of all mothers in this population exclusively breastfeed at 6 weeks.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Estimation</span>"
     ]
@@ -505,6 +635,16 @@
     "title": "Estimation",
     "section": "Worked Example",
     "text": "Worked Example\nA researcher wants to estimate the mean systolic blood pressure of elderly patients in a district, with a 95% CI and a margin of error of no more than 3 mmHg. A previous study reported SD = 15 mmHg.\n\\[n = \\left(\\frac{1.96 \\times 15}{3}\\right)^2 = (9.8)^2 = 96.04\n\\;\\rightarrow\\; \\textbf{97 patients}\\]\nNotice the effect of each part of the formula:\n\nA smaller \\(E\\) (more precision) needs a larger \\(n\\) — halving \\(E\\) multiplies \\(n\\) by 4.\nA larger \\(\\sigma\\) (more variable patients) needs a larger \\(n\\).\nA higher confidence level (99% uses 2.576) needs a larger \\(n\\).",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Estimation</span>"
+    ]
+  },
+  {
+    "objectID": "chapter04_estimation.html#your-turn-4.3-sample-size-for-estimating-a-mean",
+    "href": "chapter04_estimation.html#your-turn-4.3-sample-size-for-estimating-a-mean",
+    "title": "Estimation",
+    "section": "Your Turn 4.3: Sample Size for Estimating a Mean",
+    "text": "Your Turn 4.3: Sample Size for Estimating a Mean\nA nurse wants to estimate the mean HbA1c (%) of patients with type 2 diabetes in a district, with a 95% CI and a margin of error of no more than 0.2%. A pilot study gave SD = 1.1%.\n(a) How many patients are needed?\n(b) How many are needed for a 99% CI with the same margin of error?\n\n\n\n\n\n\nTipSolution: Your Turn 4.3\n\n\n\n\n\n(a) \\[n = \\left(\\frac{z_{0.975} \\cdot \\sigma}{E}\\right)^2 = \\left(\\frac{1.96 \\times 1.1}{0.2}\\right)^2 = (10.78)^2 = 116.21 \\;\\rightarrow\\; \\textbf{117 patients}\\]\n(b) \\(z_{0.995} = 2.576\\): \\[n = \\left(\\frac{2.576 \\times 1.1}{0.2}\\right)^2 = (14.168)^2 = 200.73 \\;\\rightarrow\\; \\textbf{201 patients}\\]\nHigher confidence needs a larger sample. Always round up.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Estimation</span>"
     ]
@@ -620,6 +760,16 @@
     ]
   },
   {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.1-hypotheses-and-decisions",
+    "href": "chapter05_statistical_testing.html#your-turn-5.1-hypotheses-and-decisions",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.1: Hypotheses and Decisions",
+    "text": "Your Turn 5.1: Hypotheses and Decisions\n(a) Write \\(H_0\\) and \\(H_1\\) for each study.\n\nA nurse believes that the mean daily fluid intake of elderly patients on her ward differs from 1,500 mL.\nA researcher wants to know whether the mean pain score after surgery differs between patients who received music therapy and those who did not.\nA ward wants to know whether gender is associated with falls (fell / did not fall).\n\n(b) Make the decision at \\(\\alpha = 0.05\\) for each result.\n\nChi-square test, \\(2 \\times 2\\) table: \\(\\chi^2_{cal} = 2.71\\), \\(\\chi^2_{0.95,\\,1} = 3.841\\).\nPaired-samples t test with 12 pairs: \\(t_{cal} = -2.95\\).\nSPSS gives Sig. (2-tailed) \\(= .074\\).\n\n(c) A test gives Sig. \\(= .018\\). What is the decision at \\(\\alpha = 0.01\\)?\n(d) In study (a) ii, suppose music therapy really makes no difference, but the test rejects \\(H_0\\). Which error is this?\n\n\n\n\n\n\nTipSolution: Your Turn 5.1\n\n\n\n\n\n(a)\n\n\\(H_0: \\mu = 1{,}500\\) mL; \\(H_1: \\mu \\neq 1{,}500\\) mL\n\\(H_0: \\mu_1 = \\mu_2\\); \\(H_1: \\mu_1 \\neq \\mu_2\\) (1 = music therapy, 2 = no music therapy)\n\\(H_0\\): gender and falls are independent (no association); \\(H_1\\): gender and falls are associated.\n\n(b)\n\n\\(\\chi^2_{cal} = 2.71 \\leq 3.841\\): do not reject \\(H_0\\).\n\\(df = 12 - 1 = 11\\), \\(t_{0.975,\\,11} = 2.201\\). \\(|t_{cal}| = 2.95 &gt; 2.201\\): reject \\(H_0\\).\n\\(.074 &gt; 0.05\\): do not reject \\(H_0\\).\n\n(c) \\(.018 &gt; 0.01\\): do not reject \\(H_0\\). (At \\(\\alpha = 0.05\\) the same result would be significant; a smaller \\(\\alpha\\) needs stronger evidence.)\n(d) Type I error: rejecting \\(H_0\\) when \\(H_0\\) is true.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
     "objectID": "chapter05_statistical_testing.html#chi-square-test-for-two-independent-groups",
     "href": "chapter05_statistical_testing.html#chi-square-test-for-two-independent-groups",
     "title": "Statistical Testing",
@@ -635,6 +785,16 @@
     "title": "Statistical Testing",
     "section": "Example 1: Chi-Square Test",
     "text": "Example 1: Chi-Square Test\nA cross-sectional study investigates whether smoking status is associated with hypertension in a sample of 200 adults.\n\n\n\n\nHypertension\nNo Hypertension\nTotal\n\n\n\n\nSmoker\n45\n55\n100\n\n\nNon-smoker\n25\n75\n100\n\n\nTotal\n70\n130\n200\n\n\n\nTest at \\(\\alpha = 0.05\\) whether smoking is associated with hypertension.\n\n\n\n\n\n\nTipSolution\n\n\n\nStep 1 — Hypotheses:\n\\(H_0\\): Smoking status and hypertension are independent (no association).\n\\(H_1\\): Smoking status and hypertension are associated.\nStep 2 — \\(\\alpha = 0.05\\)\nStep 3 — Expected frequencies and test statistic:\n\\[E = \\frac{\\text{Row total} \\times \\text{Column total}}{n}\\]\n\n\n\n\nTable 7.2: Observed (O) and Expected (E) Frequencies\n\n\n\n\n\n\nGroup\nO (Hyp.)\nE (Hyp.)\nO (No Hyp.)\nE (No Hyp.)\n\n\n\n\nSmoker\n45\n35\n55\n65\n\n\nNon-smoker\n25\n35\n75\n65\n\n\n\n\n\n\n\n\nAll expected frequencies are \\(\\geq 5\\), so the chi-square test is valid.\n\\[\\chi^2_{cal} = \\frac{(45-35)^2}{35} + \\frac{(55-65)^2}{65} +\n           \\frac{(25-35)^2}{35} + \\frac{(75-65)^2}{65}\\]\n\\[= \\frac{100}{35} + \\frac{100}{65} + \\frac{100}{35} + \\frac{100}{65}\n= 2.857 + 1.538 + 2.857 + 1.538 = \\mathbf{8.791}\\]\n\\(df = (2-1)(2-1) = 1\\)\nStep 4 — Compare:\nCritical value from the chi-square table: \\(\\chi^2_{0.95,\\,1} = 3.841\\). Since \\(\\chi^2_{cal} = 8.791 &gt; 3.841\\), the test statistic falls in the rejection region.\nSPSS (Pearson Chi-Square row) would report \\(p = 0.003\\), which is \\(&lt; 0.05\\) — the same decision.\nStep 5 — Decision and interpretation:\nWe reject \\(H_0\\). There is a statistically significant association between smoking status and hypertension (\\(\\chi^2 = 8.79\\), \\(df = 1\\), \\(p = 0.003\\)). Smokers have a higher prevalence of hypertension (45%) than non-smokers (25%).\nBecause this is a cross-sectional study, the result shows an association, not that smoking causes hypertension.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.2-chi-square-test",
+    "href": "chapter05_statistical_testing.html#your-turn-5.2-chi-square-test",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.2: Chi-Square Test",
+    "text": "Your Turn 5.2: Chi-Square Test\nA hospital compared catheter-associated urinary tract infection (CAUTI) between a ward whose nurses received hand-hygiene training and a ward with usual practice.\n\n\n\n\nCAUTI\nNo CAUTI\nTotal\n\n\n\n\nTraining\n8\n92\n100\n\n\nUsual practice\n20\n80\n100\n\n\nTotal\n28\n172\n200\n\n\n\nTest at \\(\\alpha = 0.05\\) whether the type of ward is associated with CAUTI. SPSS reports Pearson Chi-Square Asymp. Sig. (2-sided) \\(= .014\\).\n\n\n\n\n\n\nTipSolution: Your Turn 5.2\n\n\n\n\n\nStep 1. \\(H_0\\): type of ward and CAUTI are independent (no association); \\(H_1\\): type of ward and CAUTI are associated.\nStep 2. \\(\\alpha = 0.05\\)\nStep 3. Expected counts: \\(E = \\dfrac{100 \\times 28}{200} = 14\\) for CAUTI and \\(E = \\dfrac{100 \\times 172}{200} = 86\\) for no CAUTI, in both rows. All are \\(\\geq 5\\), so the chi-square test is valid.\n\\[\\chi^2_{cal} = \\frac{(8-14)^2}{14} + \\frac{(92-86)^2}{86} + \\frac{(20-14)^2}{14} + \\frac{(80-86)^2}{86}\\] \\[= 2.571 + 0.419 + 2.571 + 0.419 = \\mathbf{5.980}, \\qquad df = (2-1)(2-1) = 1\\]\nStep 4. \\(\\chi^2_{0.95,\\,1} = 3.841\\). Since \\(5.980 &gt; 3.841\\), the test statistic falls in the rejection region. SPSS: \\(p = .014 &lt; 0.05\\), the same decision.\nStep 5. Reject \\(H_0\\). At the 0.05 level, the type of ward is associated with CAUTI: the infection rate was lower on the training ward (8%) than on the usual-practice ward (20%).",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
     ]
@@ -670,6 +830,16 @@
     ]
   },
   {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.3-independent-samples-t-test",
+    "href": "chapter05_statistical_testing.html#your-turn-5.3-independent-samples-t-test",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.3: Independent Samples t-Test",
+    "text": "Your Turn 5.3: Independent Samples t-Test\nA study compared the weight loss (kg) after 12 weeks between patients in a diet-and-exercise programme and patients receiving usual care.\n\n\n\nGroup\nn\nMean weight loss\nSD\n\n\n\n\nProgramme\n10\n6.5\n2.1\n\n\nUsual care\n12\n4.1\n2.5\n\n\n\nSPSS gives Levene’s test Sig. \\(= .482\\). Test at \\(\\alpha = 0.05\\) whether the mean weight loss differs between the two groups.\n\n\n\n\n\n\nTipSolution: Your Turn 5.3\n\n\n\n\n\nLevene’s Sig. \\(= .482 &gt; 0.05\\), so the variances can be assumed equal: use the pooled standard error.\nStep 1. \\(H_0: \\mu_1 = \\mu_2\\); \\(H_1: \\mu_1 \\neq \\mu_2\\)\nStep 2. \\(\\alpha = 0.05\\)\nStep 3. \\[s_p = \\sqrt{\\frac{(10-1)(2.1)^2 + (12-1)(2.5)^2}{10+12-2}}\n     = \\sqrt{\\frac{39.69 + 68.75}{20}} = \\sqrt{5.422} = 2.329\\] \\[SE = 2.329 \\times \\sqrt{\\frac{1}{10} + \\frac{1}{12}} = 2.329 \\times 0.4282 = 0.997\\] \\[t_{cal} = \\frac{6.5 - 4.1}{0.997} = \\frac{2.4}{0.997} = \\mathbf{2.407}, \\qquad df = 10 + 12 - 2 = 20\\]\nStep 4. \\(t_{0.975,\\,20} = 2.086\\). Since \\(|t_{cal}| = 2.407 &gt; 2.086\\), the test statistic falls in the rejection region.\nStep 5. Reject \\(H_0\\). At the 0.05 level, the mean weight loss differs between the two groups; the programme group lost more weight (6.5 vs 4.1 kg).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
     "objectID": "chapter05_statistical_testing.html#paired-samples-t-test",
     "href": "chapter05_statistical_testing.html#paired-samples-t-test",
     "title": "Statistical Testing",
@@ -685,6 +855,16 @@
     "title": "Statistical Testing",
     "section": "Example 3: Paired Samples t-Test",
     "text": "Example 3: Paired Samples t-Test\nA study measures the diastolic blood pressure (DBP) of 10 patients before and after 4 weeks of a lifestyle intervention.\n\n\n\n\nTable 8.1: DBP Before and After Lifestyle Intervention (n = 10 patients)\n\n\n\n\n\n\nPatient\nDBP Before (mmHg)\nDBP After (mmHg)\nDifference d = Before - After\n\n\n\n\nPatient 1\n92\n85\n7\n\n\nPatient 2\n88\n82\n6\n\n\nPatient 3\n95\n89\n6\n\n\nPatient 4\n100\n91\n9\n\n\nPatient 5\n85\n80\n5\n\n\nPatient 6\n97\n88\n9\n\n\nPatient 7\n90\n84\n6\n\n\nPatient 8\n94\n87\n7\n\n\nPatient 9\n88\n83\n5\n\n\nPatient 10\n96\n88\n8\n\n\n\n\n\n\n\n\nTest at \\(\\alpha = 0.05\\) whether the mean DBP changed after the intervention. Assume the differences are approximately normally distributed.\n\n\n\n\n\n\nTipSolution\n\n\n\nStep 1 — Hypotheses:\n\\(H_0: \\mu_d = 0\\) (no mean change in DBP)\n\\(H_1: \\mu_d \\neq 0\\) (mean DBP has changed)\nStep 2 — \\(\\alpha = 0.05\\)\nStep 3 — Compute \\(\\bar{d}\\), \\(s_d\\) and the test statistic:\n\\[\\bar{d} = \\frac{68}{10} = 6.8 \\text{ mmHg}\\]\n\\[s_d = \\sqrt{\\frac{\\sum(d_i - \\bar{d})^2}{n-1}} = 1.476\\]\n\\[t_{cal} = \\frac{\\bar{d}}{s_d/\\sqrt{n}} = \\frac{6.8}{1.476/\\sqrt{10}}\n= \\frac{6.8}{0.467} = 14.571\\]\n\\(df = n - 1 = 9\\)\nStep 4 — Compare:\n\\(t_{0.975,\\,9} = 2.262\\). Since \\(|t_{cal}| = 14.571 &gt; 2.262\\), the test statistic falls in the rejection region. SPSS would report \\(p &lt; 0.001\\).\nStep 5 — Decision and interpretation:\nWe reject \\(H_0\\). Mean diastolic blood pressure changed significantly after the intervention (\\(t = 14.57\\), \\(df = 9\\), \\(p &lt; 0.001\\)). Because \\(\\bar{d}\\) = Before − After is positive, DBP decreased, by 6.8 mmHg on average.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.4-paired-samples-t-test",
+    "href": "chapter05_statistical_testing.html#your-turn-5.4-paired-samples-t-test",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.4: Paired Samples t-Test",
+    "text": "Your Turn 5.4: Paired Samples t-Test\nThe heart rate (beats per minute) of 8 anxious patients was measured before and after 10 minutes of slow-breathing exercise. The differences are approximately normally distributed.\n\n\n\nPatient\n1\n2\n3\n4\n5\n6\n7\n8\n\n\n\n\nBefore\n88\n92\n85\n96\n90\n84\n94\n87\n\n\nAfter\n82\n85\n83\n88\n86\n82\n87\n84\n\n\n\\(d\\) = Before \\(-\\) After\n\n\n\n\n\n\n\n\n\n\n\\(d^2\\)\n\n\n\n\n\n\n\n\n\n\n\nTest at \\(\\alpha = 0.05\\) whether the mean heart rate changed.\n\n\n\n\n\n\nTipSolution: Your Turn 5.4\n\n\n\n\n\n\n\n\n\\(d\\)\n6\n7\n2\n8\n4\n2\n7\n3\n\\(\\sum d = 39\\)\n\n\n\n\n\\(d^2\\)\n36\n49\n4\n64\n16\n4\n49\n9\n\\(\\sum d^2 = 231\\)\n\n\n\nStep 1. \\(H_0: \\mu_d = 0\\); \\(H_1: \\mu_d \\neq 0\\)\nStep 2. \\(\\alpha = 0.05\\)\nStep 3. \\(\\bar{d} = \\dfrac{39}{8} = 4.875\\). Using the computational formula from Chapter 2 on the \\(d\\) values: \\[s_d = \\sqrt{\\frac{8(231) - 39^2}{8(8-1)}} = \\sqrt{\\frac{1{,}848 - 1{,}521}{56}} = \\sqrt{5.839} = 2.416\\] \\[t_{cal} = \\frac{4.875}{2.416/\\sqrt{8}} = \\frac{4.875}{0.854} = \\mathbf{5.706}, \\qquad df = 8 - 1 = 7\\]\nStep 4. \\(t_{0.975,\\,7} = 2.365\\). Since \\(|t_{cal}| = 5.706 &gt; 2.365\\), the test statistic falls in the rejection region.\nStep 5. Reject \\(H_0\\). At the 0.05 level, the mean heart rate changed. Since \\(\\bar{d}\\) = Before \\(-\\) After is positive, heart rate decreased, by 4.9 beats per minute on average.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
     ]
@@ -710,6 +890,16 @@
     ]
   },
   {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.5-mann-whitney-u-test",
+    "href": "chapter05_statistical_testing.html#your-turn-5.5-mann-whitney-u-test",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.5: Mann-Whitney U Test",
+    "text": "Your Turn 5.5: Mann-Whitney U Test\nPatients on two wards rated their satisfaction with nursing care on a scale of 0–10 (ordinal). Different patients were on each ward.\n\n\n\nWard\nSatisfaction scores\n\n\n\n\nWard A\n8, 9, 7, 9, 6, 8\n\n\nWard B\n5, 6, 4, 7, 3, 5\n\n\n\nTest at \\(\\alpha = 0.05\\) whether satisfaction differs between the two wards.\n\n\n\n\n\n\nTipSolution: Your Turn 5.5\n\n\n\n\n\nStep 1. \\(H_0\\): satisfaction scores on the two wards are equal; \\(H_1\\): they are different.\nStep 2. \\(\\alpha = 0.05\\)\nStep 3. Rank all 12 scores together (ties share the average rank):\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nScore\n3\n4\n5\n5\n6\n6\n7\n7\n8\n8\n9\n9\n\n\n\n\nRank\n1\n2\n3.5\n3.5\n5.5\n5.5\n7.5\n7.5\n9.5\n9.5\n11.5\n11.5\n\n\n\n\\[W_A = 9.5 + 11.5 + 7.5 + 11.5 + 5.5 + 9.5 = 55, \\qquad\nW_B = 3.5 + 5.5 + 2 + 7.5 + 1 + 3.5 = 23\\]\n(Check: \\(55 + 23 = 78 = 12 \\times 13 / 2\\).)\n\\[U_A = 36 + 21 - 55 = 2, \\qquad U_B = 36 + 21 - 23 = 34, \\qquad U = 2\\] \\[\\mu_U = 18, \\qquad \\sigma_U = \\sqrt{\\frac{6 \\times 6 \\times 13}{12}} = \\sqrt{39} = 6.245, \\qquad\nz_{cal} = \\frac{2 - 18}{6.245} = \\mathbf{-2.56}\\]\nStep 4. \\(|z_{cal}| = 2.56 &gt; 1.96\\): the result is significant. \\(p = 2 \\times (1 - 0.9948) = 0.010\\).\nStep 5. Reject \\(H_0\\). At the 0.05 level, satisfaction differs between the wards. Ward A has the higher mean rank (\\(55/6 = 9.2\\) vs \\(23/6 = 3.8\\)), so patients on Ward A were more satisfied.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
     "objectID": "chapter05_statistical_testing.html#wilcoxon-signed-ranks-test-for-two-related-groups",
     "href": "chapter05_statistical_testing.html#wilcoxon-signed-ranks-test-for-two-related-groups",
     "title": "Statistical Testing",
@@ -730,11 +920,31 @@
     ]
   },
   {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.6-wilcoxon-signed-ranks-test",
+    "href": "chapter05_statistical_testing.html#your-turn-5.6-wilcoxon-signed-ranks-test",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.6: Wilcoxon Signed-Ranks Test",
+    "text": "Your Turn 5.6: Wilcoxon Signed-Ranks Test\nSleep quality (0–10, ordinal) of 8 patients was rated before and after one week of music therapy at bedtime.\n\n\n\nPatient\n1\n2\n3\n4\n5\n6\n7\n8\n\n\n\n\nBefore\n4\n5\n3\n6\n4\n5\n2\n5\n\n\nAfter\n6\n7\n3\n8\n7\n6\n5\n4\n\n\n\nTest at \\(\\alpha = 0.05\\) whether sleep quality changed. Use \\(d\\) = Before \\(-\\) After.\n\n\n\n\n\n\nTipSolution: Your Turn 5.6\n\n\n\n\n\nStep 1. \\(H_0\\): sleep quality before and after music therapy is equal; \\(H_1\\): it is different.\nStep 2. \\(\\alpha = 0.05\\)\nStep 3. Patient 3 has \\(d = 0\\), so that pair is discarded: \\(n = 7\\).\n\n\n\nPatient\n1\n2\n4\n5\n6\n7\n8\n\n\n\n\n\\(d\\)\n\\(-2\\)\n\\(-2\\)\n\\(-2\\)\n\\(-3\\)\n\\(-1\\)\n\\(-3\\)\n\\(+1\\)\n\n\nRank of \\(\\lvert d \\rvert\\)\n4\n4\n4\n6.5\n1.5\n6.5\n1.5\n\n\n\nThe two 1s share ranks 1–2 (1.5 each), the three 2s share ranks 3–5 (4 each), and the two 3s share ranks 6–7 (6.5 each).\n\\[W^{+} = 1.5 \\;(\\text{patient } 8), \\qquad W^{-} = 4 + 4 + 4 + 6.5 + 1.5 + 6.5 = 26.5\\]\n(Check: \\(1.5 + 26.5 = 28 = 7 \\times 8 / 2\\).) \\(W = \\min(1.5,\\; 26.5) = 1.5\\)\n\\[\\mu_W = \\frac{7 \\times 8}{4} = 14, \\qquad\n\\sigma_W = \\sqrt{\\frac{7 \\times 8 \\times 15}{24}} = \\sqrt{35} = 5.916, \\qquad\nz_{cal} = \\frac{1.5 - 14}{5.916} = \\mathbf{-2.11}\\]\nStep 4. \\(|z_{cal}| = 2.11 &gt; 1.96\\): the result is significant. \\(p = 2 \\times (1 - 0.9826) = 0.035\\).\nStep 5. Reject \\(H_0\\). At the 0.05 level, sleep quality changed. Most differences (Before \\(-\\) After) are negative, so sleep quality was higher after music therapy.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
     "objectID": "chapter05_statistical_testing.html#choosing-the-right-test",
     "href": "chapter05_statistical_testing.html#choosing-the-right-test",
     "title": "Statistical Testing",
     "section": "Choosing the Right Test",
     "text": "Choosing the Right Test\n\n\n\n\nTable 9.3: Guide to Choosing the Correct Statistical Test (Two Groups)\n\n\n\n\n\n\nOutcome Data Type\nStudy Design\nStatistical Test\nSPSS Procedure\n\n\n\n\nCategorical (Nominal)\n2 independent groups\nChi-square test\nAnalyze -&gt; Descriptive Statistics -&gt; Crosstabs\n\n\nContinuous (normal)\n2 independent groups\nIndependent samples t-test\nAnalyze -&gt; Compare Means -&gt; Independent-Samples T Test\n\n\nContinuous (normal)\n2 related (paired) groups\nPaired samples t-test\nAnalyze -&gt; Compare Means -&gt; Paired-Samples T Test\n\n\nOrdinal or non-normal continuous\n2 independent groups\nMann-Whitney U test\nAnalyze -&gt; Nonparametric Tests -&gt; Legacy Dialogs -&gt; 2 Independent Samples\n\n\nOrdinal or non-normal continuous\n2 related (paired) groups\nWilcoxon signed-ranks test\nAnalyze -&gt; Nonparametric Tests -&gt; Legacy Dialogs -&gt; 2 Related Samples\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 9.1: Decision flowchart for selecting the correct test (two-group comparisons)\n\n\n\n\n\n\n\n\n\n\n\nWarningOrdinal Outcomes Always Go to a Rank Test\n\n\n\nAn ordinal outcome — such as a pain score, a satisfaction rating or a stage of disease — is never analysed with a t-test, even if it is written as numbers. Use the Mann-Whitney U test (independent groups) or the Wilcoxon signed-ranks test (paired).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
+    ]
+  },
+  {
+    "objectID": "chapter05_statistical_testing.html#your-turn-5.7-choosing-the-right-test",
+    "href": "chapter05_statistical_testing.html#your-turn-5.7-choosing-the-right-test",
+    "title": "Statistical Testing",
+    "section": "Your Turn 5.7: Choosing the Right Test",
+    "text": "Your Turn 5.7: Choosing the Right Test\nChoose the most appropriate test for each study: chi-square, independent-samples t test, paired-samples t test, Mann-Whitney U test or Wilcoxon signed-ranks test.\n(a) Whether the proportion of patients who fell (yes / no) differs between wards with bed alarms and wards without.\n(b) The mean systolic blood pressure of 25 patients before and after a salt-reduction programme; the differences are normally distributed.\n(c) Satisfaction with care (very dissatisfied to very satisfied) of patients in two different hospitals.\n(d) The mean birth weight of babies of mothers who smoked and of mothers who did not; birth weight is normally distributed in both groups.\n(e) Pain score (0–10) of the same patients before and after a back massage.\n\n\n\n\n\n\nTipSolution: Your Turn 5.7\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStudy\nOutcome\nDesign\nTest\n\n\n\n\na.\nCategorical (fell: yes/no)\nTwo independent groups\nChi-square test\n\n\nb.\nContinuous, differences normal\nPaired (same patients)\nPaired-samples t test\n\n\nc.\nOrdinal\nTwo independent groups\nMann-Whitney U test\n\n\nd.\nContinuous, normal\nTwo independent groups\nIndependent-samples t test\n\n\ne.\nOrdinal\nPaired (same patients)\nWilcoxon signed-ranks test",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Statistical Testing</span>"
     ]
@@ -790,6 +1000,16 @@
     ]
   },
   {
+    "objectID": "chapter06_statistical_modeling.html#your-turn-6.1-calculating-and-testing-pearsons-r",
+    "href": "chapter06_statistical_modeling.html#your-turn-6.1-calculating-and-testing-pearsons-r",
+    "title": "Introduction to Statistical Modeling",
+    "section": "Your Turn 6.1: Calculating and Testing Pearson’s r",
+    "text": "Your Turn 6.1: Calculating and Testing Pearson’s r\nA nurse records the hours of exercise per week (\\(x\\)) and the resting heart rate (\\(y\\), beats per minute) of 6 adults:\n\n\n\nAdult\n1\n2\n3\n4\n5\n6\n\n\n\n\nExercise \\(x\\) (hours/week)\n1\n2\n3\n5\n6\n8\n\n\nHeart rate \\(y\\) (bpm)\n80\n82\n75\n76\n70\n71\n\n\n\n(a) Make a table of \\(x\\), \\(y\\), \\(x^2\\), \\(y^2\\) and \\(xy\\), and calculate Pearson’s \\(r\\) (3 decimals).\n(b) Describe the relationship.\n(c) Test at \\(\\alpha = 0.05\\) whether there is a significant linear relationship.\n\n\n\n\n\n\nTipSolution: Your Turn 6.1\n\n\n\n\n\n(a)\n\n\n\n\\(x\\)\n\\(y\\)\n\\(x^2\\)\n\\(y^2\\)\n\\(xy\\)\n\n\n\n\n1\n80\n1\n6,400\n80\n\n\n2\n82\n4\n6,724\n164\n\n\n3\n75\n9\n5,625\n225\n\n\n5\n76\n25\n5,776\n380\n\n\n6\n70\n36\n4,900\n420\n\n\n8\n71\n64\n5,041\n568\n\n\n25\n454\n139\n34,466\n1,837\n\n\n\n\\[n\\sum xy - \\sum x \\sum y = 6(1{,}837) - 25(454) = 11{,}022 - 11{,}350 = -328\\] \\[n\\sum x^2 - \\left(\\sum x\\right)^2 = 6(139) - 25^2 = 834 - 625 = 209\\] \\[n\\sum y^2 - \\left(\\sum y\\right)^2 = 6(34{,}466) - 454^2 = 206{,}796 - 206{,}116 = 680\\] \\[r = \\frac{-328}{\\sqrt{209 \\times 680}} = \\frac{-328}{\\sqrt{142{,}120}} = \\frac{-328}{376.988} = \\mathbf{-0.870}\\]\n(b) A very strong negative linear relationship (\\(|r| \\geq 0.80\\)): adults who exercise more tend to have a lower resting heart rate.\n(c)\nStep 1. \\(H_0: \\rho = 0\\); \\(H_1: \\rho \\neq 0\\)\nStep 2. \\(\\alpha = 0.05\\)\nStep 3. \\[t_{cal} = \\frac{r\\sqrt{n-2}}{\\sqrt{1-r^2}} = \\frac{-0.870\\sqrt{4}}{\\sqrt{1 - 0.757}} = \\frac{-1.740}{0.493} = \\mathbf{-3.529}, \\qquad df = 6 - 2 = 4\\]\nStep 4. \\(t_{0.975,\\,4} = 2.776\\). Since \\(|t_{cal}| = 3.529 &gt; 2.776\\), the test statistic falls in the rejection region.\nStep 5. Reject \\(H_0\\). At the 0.05 level, there is a significant negative linear relationship between hours of exercise and resting heart rate.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Introduction to Statistical Modeling</span>"
+    ]
+  },
+  {
     "objectID": "chapter06_statistical_modeling.html#the-regression-equation",
     "href": "chapter06_statistical_modeling.html#the-regression-equation",
     "title": "Introduction to Statistical Modeling",
@@ -830,6 +1050,16 @@
     ]
   },
   {
+    "objectID": "chapter06_statistical_modeling.html#your-turn-6.2-fitting-a-regression-line",
+    "href": "chapter06_statistical_modeling.html#your-turn-6.2-fitting-a-regression-line",
+    "title": "Introduction to Statistical Modeling",
+    "section": "Your Turn 6.2: Fitting a Regression Line",
+    "text": "Your Turn 6.2: Fitting a Regression Line\nUse the data in Your Turn 6.1 (exercise \\(x\\), heart rate \\(y\\)).\n(a) Find the regression equation \\(\\hat{Y} = b_0 + b_1 X\\).\n(b) Interpret the slope.\n(c) Predict the resting heart rate of an adult who exercises 4 hours per week.\n(d) Calculate and interpret \\(R^2\\).\n\n\n\n\n\n\nTipSolution: Your Turn 6.2\n\n\n\n\n\n(a) Reusing the numbers from Your Turn 6.1: \\[b_1 = \\frac{-328}{209} = -1.5694\\] \\[\\bar{x} = \\frac{25}{6} = 4.1667, \\qquad \\bar{y} = \\frac{454}{6} = 75.6667\\] \\[b_0 = \\bar{y} - b_1\\bar{x} = 75.6667 - (-1.5694)(4.1667) = 75.6667 + 6.5392 = 82.21\\] \\[\\boxed{\\hat{Y} = 82.21 - 1.5694X}\\]\n(b) For each extra hour of exercise per week, the resting heart rate decreases by about 1.57 beats per minute on average.\n(c) \\(\\hat{Y} = 82.21 - 1.5694(4) = 82.21 - 6.28 = \\mathbf{75.9}\\) bpm\n(d) \\(R^2 = r^2 = (-0.8701)^2 = \\mathbf{0.757}\\). Hours of exercise explain 75.7% of the variation in resting heart rate; the other 24.3% is due to other factors.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Introduction to Statistical Modeling</span>"
+    ]
+  },
+  {
     "objectID": "chapter06_statistical_modeling.html#testing-the-significance-of-the-regression",
     "href": "chapter06_statistical_modeling.html#testing-the-significance-of-the-regression",
     "title": "Introduction to Statistical Modeling",
@@ -865,6 +1095,16 @@
     "title": "Introduction to Statistical Modeling",
     "section": "Example 3: Interpreting SPSS Output",
     "text": "Example 3: Interpreting SPSS Output\nA researcher uses SPSS to examine the relationship between BMI (kg/m²) and fasting blood glucose (mg/dL) in 60 adults. The following output is obtained:\nModel Summary:\n\n\n\nR\nR²\nAdjusted R²\nStd. Error\n\n\n\n\n0.612\n0.375\n0.364\n14.23\n\n\n\nCoefficients:\n\n\n\n\nB\nStd. Error\nt\nSig.\n\n\n\n\nConstant\n48.32\n11.45\n4.22\n&lt; 0.001\n\n\nBMI\n2.91\n0.46\n6.33\n&lt; 0.001\n\n\n\n\n\n\n\n\n\nTipInterpretation\n\n\n\nCorrelation: \\(r = 0.612\\) — a strong positive relationship between BMI and fasting blood glucose (0.60–0.79 in the guideline table).\nRegression equation: \\[\\hat{Y} = 48.32 + 2.91 \\times \\text{BMI}\\]\nSlope (\\(b_1 = 2.91\\)): For each 1 kg/m² increase in BMI, fasting blood glucose increases by 2.91 mg/dL on average.\nIntercept (\\(b_0 = 48.32\\)): The predicted fasting glucose when BMI = 0 is 48.32 mg/dL. (Note: BMI of 0 is not a meaningful value in practice — the intercept is simply a mathematical anchor for the line.)\n\\(R^2 = 0.375\\): BMI explains 37.5% of the variation in fasting blood glucose. The remaining 62.5% is due to other factors (diet, genetics, physical activity, etc.).\nSignificance (\\(p &lt; 0.001\\)): The slope is highly significant — BMI is a statistically significant predictor of fasting blood glucose.\nPrediction example: A person with BMI = 28 kg/m²: \\[\\hat{Y} = 48.32 + 2.91 \\times 28 = 48.32 + 81.48 = 129.8 \\text{ mg/dL}\\]",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Introduction to Statistical Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "chapter06_statistical_modeling.html#your-turn-6.3-interpreting-spss-output",
+    "href": "chapter06_statistical_modeling.html#your-turn-6.3-interpreting-spss-output",
+    "title": "Introduction to Statistical Modeling",
+    "section": "Your Turn 6.3: Interpreting SPSS Output",
+    "text": "Your Turn 6.3: Interpreting SPSS Output\nA researcher uses SPSS to study whether gestational age (weeks) predicts birth weight (g) in 50 babies.\nModel Summary:\n\n\n\nR\nR²\nAdjusted R²\nStd. Error\n\n\n\n\n0.742\n0.551\n0.542\n312.6\n\n\n\nCoefficients:\n\n\n\n\nB\nStd. Error\nt\nSig.\nLower\nUpper\n\n\n\n\nConstant\n-3,410.5\n812.3\n-4.20\n&lt; 0.001\n-5,044.0\n-1,777.0\n\n\nGestational age\n172.4\n22.4\n7.70\n&lt; 0.001\n127.4\n217.4\n\n\n\n(Lower and Upper are the 95% Confidence Interval for B.)\n(a) Which variable is \\(X\\) and which is \\(Y\\)?\n(b) Describe the correlation and interpret \\(R^2\\).\n(c) Write the regression equation and interpret the slope.\n(d) Is gestational age a significant predictor? Give two reasons from the output.\n(e) Does the Constant have a clinical meaning here?\n(f) Predict the birth weight of a baby born at 38 weeks.\n\n\n\n\n\n\nTipSolution: Your Turn 6.3\n\n\n\n\n\n(a) \\(X\\) = gestational age (the predictor); \\(Y\\) = birth weight (the outcome).\n(b) \\(r = 0.742\\): a strong positive relationship. \\(R^2 = 0.551\\): gestational age explains 55.1% of the variation in birth weight.\n(c) \\(\\widehat{\\text{Birth weight}} = -3{,}410.5 + 172.4 \\times \\text{Gestational age}\\). For each extra week of gestation, birth weight increases by 172.4 g on average.\n(d) Yes. In the Gestational age row, Sig. \\(&lt; 0.001 &lt; 0.05\\), and the 95% CI for B (127.4 to 217.4) does not include 0.\n(e) No. The Constant is the predicted birth weight at a gestational age of 0 weeks, which is impossible and far outside the data, so it has no clinical meaning (a negative weight shows this clearly).\n(f) \\(\\hat{Y} = -3{,}410.5 + 172.4(38) = -3{,}410.5 + 6{,}551.2 = \\mathbf{3{,}140.7}\\) g",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Introduction to Statistical Modeling</span>"
     ]

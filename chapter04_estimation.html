@@ -220,15 +220,18 @@ window.Quarto = {
   <li><a href="#interpreting-a-confidence-interval" id="toc-interpreting-a-confidence-interval" class="nav-link" data-scroll-target="#interpreting-a-confidence-interval">Interpreting a Confidence Interval</a></li>
   <li><a href="#example-1-95-ci-for-a-mean-σ-unknown" id="toc-example-1-95-ci-for-a-mean-σ-unknown" class="nav-link" data-scroll-target="#example-1-95-ci-for-a-mean-σ-unknown">Example 1: 95% CI for a Mean (σ unknown)</a></li>
   <li><a href="#example-2-effect-of-sample-size-on-ci-width" id="toc-example-2-effect-of-sample-size-on-ci-width" class="nav-link" data-scroll-target="#example-2-effect-of-sample-size-on-ci-width">Example 2: Effect of Sample Size on CI Width</a></li>
+  <li><a href="#your-turn-4.1-95-ci-for-a-mean" id="toc-your-turn-4.1-95-ci-for-a-mean" class="nav-link" data-scroll-target="#your-turn-4.1-95-ci-for-a-mean">Your Turn 4.1: 95% CI for a Mean</a></li>
   </ul></li>
   <li><a href="#confidence-interval-for-a-proportion" id="toc-confidence-interval-for-a-proportion" class="nav-link" data-scroll-target="#confidence-interval-for-a-proportion">Confidence Interval for a Proportion</a>
   <ul class="collapse">
   <li><a href="#example-3-95-ci-for-a-proportion" id="toc-example-3-95-ci-for-a-proportion" class="nav-link" data-scroll-target="#example-3-95-ci-for-a-proportion">Example 3: 95% CI for a Proportion</a></li>
+  <li><a href="#your-turn-4.2-95-ci-for-a-proportion" id="toc-your-turn-4.2-95-ci-for-a-proportion" class="nav-link" data-scroll-target="#your-turn-4.2-95-ci-for-a-proportion">Your Turn 4.2: 95% CI for a Proportion</a></li>
   </ul></li>
   <li><a href="#sample-size-for-estimating-a-mean" id="toc-sample-size-for-estimating-a-mean" class="nav-link" data-scroll-target="#sample-size-for-estimating-a-mean">Sample Size for Estimating a Mean</a>
   <ul class="collapse">
   <li><a href="#where-the-formula-comes-from" id="toc-where-the-formula-comes-from" class="nav-link" data-scroll-target="#where-the-formula-comes-from">Where the Formula Comes From</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked Example</a></li>
+  <li><a href="#your-turn-4.3-sample-size-for-estimating-a-mean" id="toc-your-turn-4.3-sample-size-for-estimating-a-mean" class="nav-link" data-scroll-target="#your-turn-4.3-sample-size-for-estimating-a-mean">Your Turn 4.3: Sample Size for Estimating a Mean</a></li>
   </ul></li>
   <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways">Key Takeaways</a>
   <ul class="collapse">
@@ -1005,6 +1008,36 @@ Table&nbsp;6.3: Effect of Sample Size on CI Width (xbar = 105.4, s = 18.6, 95% C
 <p><strong>Conclusion:</strong> Quadrupling the sample size (from 100 to 400) roughly <strong>halves</strong> the CI width — because SE depends on <span class="math inline">\(\sqrt{n}\)</span>, not <span class="math inline">\(n\)</span> directly (the small extra change comes from the t value getting closer to 1.96). To halve the margin of error, you need about <strong>four times</strong> the sample size.</p>
 </div>
 </div>
+</section>
+<section id="your-turn-4.1-95-ci-for-a-mean" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn-4.1-95-ci-for-a-mean">Your Turn 4.1: 95% CI for a Mean</h2>
+<p><strong>(a)</strong> <span class="math inline">\(\sigma\)</span> known. A random sample of <strong>49</strong> nursing-home residents has a mean systolic blood pressure of <span class="math inline">\(\bar{x} = 138.0\)</span> mmHg. From many previous studies, <span class="math inline">\(\sigma = 14\)</span> mmHg. Construct a 95% confidence interval for the population mean.</p>
+<p><strong>(b)</strong> <span class="math inline">\(\sigma\)</span> unknown. The haemoglobin of a random sample of <strong>16</strong> pregnant women has <span class="math inline">\(\bar{x} = 11.6\)</span> g/dL and <span class="math inline">\(s = 1.2\)</span> g/dL. Haemoglobin is approximately normally distributed. Construct a 95% confidence interval for the population mean.</p>
+<p><strong>(c)</strong> Interpret the interval in (b).</p>
+<p><strong>(d)</strong> If a 90% interval were built from the data in (b), would it be wider or narrower? Why?</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution: Your Turn 4.1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(a)</strong> <span class="math inline">\(\sigma\)</span> is known, so use <span class="math inline">\(z_{0.975} = 1.96\)</span>. <span class="math display">\[SE = \frac{\sigma}{\sqrt{n}} = \frac{14}{\sqrt{49}} = \frac{14}{7} = 2.00\]</span> <span class="math display">\[138.0 \pm 1.96 \times 2.00 = 138.0 \pm 3.92\]</span> <span class="math display">\[\textbf{95\% CI: } (134.08, \; 141.92) \text{ mmHg}\]</span></p>
+<p><strong>(b)</strong> <span class="math inline">\(\sigma\)</span> is unknown, so use <span class="math inline">\(t\)</span> with <span class="math inline">\(df = 16 - 1 = 15\)</span>: <span class="math inline">\(t_{0.975,\,15} = 2.131\)</span>. <span class="math display">\[SE = \frac{s}{\sqrt{n}} = \frac{1.2}{\sqrt{16}} = \frac{1.2}{4} = 0.30\]</span> <span class="math display">\[11.6 \pm 2.131 \times 0.30 = 11.6 \pm 0.64\]</span> <span class="math display">\[\textbf{95\% CI: } (10.96, \; 12.24) \text{ g/dL}\]</span></p>
+<p><strong>(c)</strong> We are 95% confident that the true mean haemoglobin of all pregnant women in this population is between <strong>10.96 and 12.24 g/dL</strong>. <em>(It does not mean that 95% of the women have haemoglobin in this range.)</em></p>
+<p><strong>(d)</strong> <strong>Narrower.</strong> A lower confidence level uses a smaller critical value (<span class="math inline">\(t_{0.95,\,15} = 1.753\)</span> instead of 2.131), so the margin of error is smaller.</p>
+</div>
+</div>
+</div>
+<hr>
+<div class="quiz" data-steps="Quiz M9 | Lab 4.1: CI for a mean (Explore, Compute) | Quiz M10">
+
+</div>
 <hr>
 </section>
 </section>
@@ -1052,6 +1085,32 @@ Table&nbsp;6.3: Effect of Sample Size on CI Width (xbar = 105.4, s = 18.6, 95% C
 <p><strong>Interpretation:</strong> We are 95% confident that the true prevalence of hypertension in this population is between <strong>27.4% and 40.6%</strong>.</p>
 </div>
 </div>
+</section>
+<section id="your-turn-4.2-95-ci-for-a-proportion" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn-4.2-95-ci-for-a-proportion">Your Turn 4.2: 95% CI for a Proportion</h2>
+<p>In a survey of <strong>250</strong> mothers, <strong>165</strong> were exclusively breastfeeding at 6 weeks after birth.</p>
+<p><strong>(a)</strong> Find <span class="math inline">\(\hat{p}\)</span> and check that the formula is valid.</p>
+<p><strong>(b)</strong> Construct a 95% confidence interval for the true proportion.</p>
+<p><strong>(c)</strong> Interpret the interval.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution: Your Turn 4.2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(a)</strong> <span class="math inline">\(\hat{p} = \dfrac{165}{250} = 0.66\)</span></p>
+<p><span class="math inline">\(n\hat{p} = 250 \times 0.66 = 165 \geq 5\)</span> and <span class="math inline">\(n(1 - \hat{p}) = 250 \times 0.34 = 85 \geq 5\)</span>, so the formula is valid.</p>
+<p><strong>(b)</strong> <span class="math display">\[SE = \sqrt{\frac{0.66 \times 0.34}{250}} = \sqrt{\frac{0.2244}{250}} = \sqrt{0.0008976} = 0.0300\]</span> <span class="math display">\[0.66 \pm 1.96 \times 0.0300 = 0.66 \pm 0.059\]</span> <span class="math display">\[\textbf{95\% CI: } (0.601, \; 0.719) \quad \text{or} \quad (60.1\%, \; 71.9\%)\]</span></p>
+<p><strong>(c)</strong> We are 95% confident that between <strong>60.1% and 71.9%</strong> of all mothers in this population exclusively breastfeed at 6 weeks.</p>
+</div>
+</div>
+</div>
 <hr>
 </section>
 </section>
@@ -1095,6 +1154,30 @@ n = \left(\frac{z_{1-\alpha/2} \cdot \sigma}{E}\right)^2\]</span></p>
 <li>A <strong>larger</strong> <span class="math inline">\(\sigma\)</span> (more variable patients) needs a <strong>larger</strong> <span class="math inline">\(n\)</span>.</li>
 <li>A <strong>higher</strong> confidence level (99% uses 2.576) needs a <strong>larger</strong> <span class="math inline">\(n\)</span>.</li>
 </ul>
+</section>
+<section id="your-turn-4.3-sample-size-for-estimating-a-mean" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn-4.3-sample-size-for-estimating-a-mean">Your Turn 4.3: Sample Size for Estimating a Mean</h2>
+<p>A nurse wants to estimate the mean HbA1c (%) of patients with type 2 diabetes in a district, with a <strong>95% CI</strong> and a margin of error of <strong>no more than 0.2%</strong>. A pilot study gave <strong>SD = 1.1%</strong>.</p>
+<p><strong>(a)</strong> How many patients are needed?</p>
+<p><strong>(b)</strong> How many are needed for a <strong>99%</strong> CI with the same margin of error?</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution: Your Turn 4.3
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(a)</strong> <span class="math display">\[n = \left(\frac{z_{0.975} \cdot \sigma}{E}\right)^2 = \left(\frac{1.96 \times 1.1}{0.2}\right)^2 = (10.78)^2 = 116.21 \;\rightarrow\; \textbf{117 patients}\]</span></p>
+<p><strong>(b)</strong> <span class="math inline">\(z_{0.995} = 2.576\)</span>: <span class="math display">\[n = \left(\frac{2.576 \times 1.1}{0.2}\right)^2 = (14.168)^2 = 200.73 \;\rightarrow\; \textbf{201 patients}\]</span></p>
+<p>Higher confidence needs a larger sample. Always round <strong>up</strong>.</p>
+</div>
+</div>
+</div>
 <hr>
 </section>
 </section>
@@ -1176,6 +1259,9 @@ n = \left(\frac{z_{1-\alpha/2} \cdot \sigma}{E}\right)^2\]</span></p>
 </tr>
 </tbody>
 </table>
+<div class="quiz" data-steps="Quiz M11 | Lab 4.2: CI for a proportion (Compute) | Quiz M12">
+
+</div>
 <hr>
 </section>
 </section>

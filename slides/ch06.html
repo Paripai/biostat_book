@@ -35,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="ch06_files/libs/revealjs/dist/theme/quarto-76c03ea97ad35697f2f870a13fd97966.css">
+  <link rel="stylesheet" href="ch06_files/libs/revealjs/dist/theme/quarto-20b418d28355a41e9793159aa5ae2961.css">
   <link href="ch06_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="ch06_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="ch06_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -534,6 +534,53 @@ Table&nbsp;3: Column totals needed for r (the same totals are reused for the reg
 </div>
 </div>
 </section>
+<section id="your-turn-6.1-calculating-and-testing-pearsons-r" class="slide level2">
+<h2>Your Turn 6.1: Calculating and Testing Pearson’s r</h2>
+<p>A nurse records the hours of exercise per week (<span class="math inline">\(x\)</span>) and the resting heart rate (<span class="math inline">\(y\)</span>, beats per minute) of 6 adults:</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Adult</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exercise <span class="math inline">\(x\)</span> (hours/week)</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr class="even">
+<td>Heart rate <span class="math inline">\(y\)</span> (bpm)</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">82</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">76</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">71</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(a)</strong> Make a table of <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>, <span class="math inline">\(x^2\)</span>, <span class="math inline">\(y^2\)</span> and <span class="math inline">\(xy\)</span>, and calculate Pearson’s <span class="math inline">\(r\)</span> (3 decimals).</p>
+<p><strong>(b)</strong> Describe the relationship.</p>
+<p><strong>(c)</strong> Test at <span class="math inline">\(\alpha = 0.05\)</span> whether there is a significant linear relationship.</p>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Quiz F7</h2>
+<div class="plan-flow">
+<div class="plan-step"><span class="plan-arrow">→</span> Lab 6.2: Correlation (Bivariate)</div>
+<div class="plan-step"><span class="plan-arrow">→</span> Quiz F8</div>
+</div>
+</section>
 <section>
 <section id="simple-linear-regression" class="title-slide slide level1 center">
 <h1>Simple Linear Regression</h1>
@@ -706,6 +753,14 @@ Figure&nbsp;3: Scatter plot with fitted regression line: Age vs.&nbsp;Systolic B
 </div>
 </div>
 </div>
+</section>
+<section id="your-turn-6.2-fitting-a-regression-line" class="slide level2">
+<h2>Your Turn 6.2: Fitting a Regression Line</h2>
+<p>Use the data in Your Turn 6.1 (exercise <span class="math inline">\(x\)</span>, heart rate <span class="math inline">\(y\)</span>).</p>
+<p><strong>(a)</strong> Find the regression equation <span class="math inline">\(\hat{Y} = b_0 + b_1 X\)</span>.</p>
+<p><strong>(b)</strong> Interpret the slope.</p>
+<p><strong>(c)</strong> Predict the resting heart rate of an adult who exercises 4 hours per week.</p>
+<p><strong>(d)</strong> Calculate and interpret <span class="math inline">\(R^2\)</span>.</p>
 </section>
 <section id="testing-the-significance-of-the-regression" class="slide level2">
 <h2>Testing the Significance of the Regression</h2>
@@ -1003,6 +1058,70 @@ Table&nbsp;7: SPSS Output: Coefficients Table
 </div>
 </div>
 </section>
+<section id="your-turn-6.3-interpreting-spss-output" class="slide level2">
+<h2>Your Turn 6.3: Interpreting SPSS Output</h2>
+<p>A researcher uses SPSS to study whether <strong>gestational age (weeks)</strong> predicts <strong>birth weight (g)</strong> in 50 babies.</p>
+<p><strong>Model Summary:</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: center;">R</th>
+<th style="text-align: center;">R²</th>
+<th style="text-align: center;">Adjusted R²</th>
+<th style="text-align: center;">Std. Error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.742</td>
+<td style="text-align: center;">0.551</td>
+<td style="text-align: center;">0.542</td>
+<td style="text-align: center;">312.6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Coefficients:</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: center;">B</th>
+<th style="text-align: center;">Std. Error</th>
+<th style="text-align: center;">t</th>
+<th style="text-align: center;">Sig.</th>
+<th style="text-align: center;">Lower</th>
+<th style="text-align: center;">Upper</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Constant</td>
+<td style="text-align: center;">-3,410.5</td>
+<td style="text-align: center;">812.3</td>
+<td style="text-align: center;">-4.20</td>
+<td style="text-align: center;">&lt; 0.001</td>
+<td style="text-align: center;">-5,044.0</td>
+<td style="text-align: center;">-1,777.0</td>
+</tr>
+<tr class="even">
+<td>Gestational age</td>
+<td style="text-align: center;">172.4</td>
+<td style="text-align: center;">22.4</td>
+<td style="text-align: center;">7.70</td>
+<td style="text-align: center;">&lt; 0.001</td>
+<td style="text-align: center;">127.4</td>
+<td style="text-align: center;">217.4</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Lower and Upper are the 95% Confidence Interval for B.)</em></p>
+<p><strong>(a)</strong> Which variable is <span class="math inline">\(X\)</span> and which is <span class="math inline">\(Y\)</span>?</p>
+<p><strong>(b)</strong> Describe the correlation and interpret <span class="math inline">\(R^2\)</span>.</p>
+<p><strong>(c)</strong> Write the regression equation and interpret the slope.</p>
+<p><strong>(d)</strong> Is gestational age a significant predictor? Give two reasons from the output.</p>
+<p><strong>(e)</strong> Does the Constant have a clinical meaning here?</p>
+<p><strong>(f)</strong> Predict the birth weight of a baby born at 38 weeks.</p>
+</section>
 <section id="key-takeaways" class="slide level2 scrollable">
 <h2>Key Takeaways</h2>
 <div class="callout callout-note no-icon callout-titled callout-style-default">
@@ -1083,6 +1202,13 @@ Table&nbsp;7: SPSS Output: Coefficients Table
 </tr>
 </tbody>
 </table>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Quiz F9</h2>
+<div class="plan-flow">
+<div class="plan-step"><span class="plan-arrow">→</span> Lab 6.1: Simple linear regression</div>
+<div class="plan-step"><span class="plan-arrow">→</span> Quiz F10</div>
+</div>
 </section>
 <section id="exercises" class="slide level2">
 <h2>Exercises</h2>

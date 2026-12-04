@@ -35,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="ch05_files/libs/revealjs/dist/theme/quarto-76c03ea97ad35697f2f870a13fd97966.css">
+  <link rel="stylesheet" href="ch05_files/libs/revealjs/dist/theme/quarto-20b418d28355a41e9793159aa5ae2961.css">
   <link href="ch05_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="ch05_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="ch05_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -391,6 +391,26 @@ Table&nbsp;2: Type I and Type II Errors in Hypothesis Testing
 </div>
 </div>
 </div>
+</section>
+<section id="your-turn-5.1-hypotheses-and-decisions" class="slide level2 scrollable">
+<h2>Your Turn 5.1: Hypotheses and Decisions</h2>
+<p><strong>(a)</strong> Write <span class="math inline">\(H_0\)</span> and <span class="math inline">\(H_1\)</span> for each study.</p>
+<ol type="i">
+<li><p>A nurse believes that the mean daily fluid intake of elderly patients on her ward differs from 1,500 mL.</p></li>
+<li><p>A researcher wants to know whether the mean pain score after surgery differs between patients who received music therapy and those who did not.</p></li>
+<li><p>A ward wants to know whether gender is associated with falls (fell / did not fall).</p></li>
+</ol>
+<p><strong>(b)</strong> Make the decision at <span class="math inline">\(\alpha = 0.05\)</span> for each result.</p>
+<ol type="i">
+<li><p>Chi-square test, <span class="math inline">\(2 \times 2\)</span> table: <span class="math inline">\(\chi^2_{cal} = 2.71\)</span>, <span class="math inline">\(\chi^2_{0.95,\,1} = 3.841\)</span>.</p></li>
+<li><p>Paired-samples t test with 12 pairs: <span class="math inline">\(t_{cal} = -2.95\)</span>.</p></li>
+<li><p>SPSS gives Sig. (2-tailed) <span class="math inline">\(= .074\)</span>.</p></li>
+</ol>
+<p><strong>(c)</strong> A test gives Sig. <span class="math inline">\(= .018\)</span>. What is the decision at <span class="math inline">\(\alpha = 0.01\)</span>?</p>
+<p><strong>(d)</strong> In study (a) ii, suppose music therapy really makes no difference, but the test rejects <span class="math inline">\(H_0\)</span>. Which error is this?</p>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Quiz F1</h2>
 </section></section>
 <section>
 <section id="statistical-testing-on-categorical-data" class="title-slide slide level1 center">
@@ -622,6 +642,47 @@ Table&nbsp;4: Observed (O) and Expected (E) Frequencies
 </div>
 </div>
 </section>
+<section id="your-turn-5.2-chi-square-test" class="slide level2">
+<h2>Your Turn 5.2: Chi-Square Test</h2>
+<p>A hospital compared catheter-associated urinary tract infection (CAUTI) between a ward whose nurses received hand-hygiene training and a ward with usual practice.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: center;">CAUTI</th>
+<th style="text-align: center;">No CAUTI</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Training</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">92</td>
+<td style="text-align: center;">100</td>
+</tr>
+<tr class="even">
+<td>Usual practice</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">100</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: center;"><strong>28</strong></td>
+<td style="text-align: center;"><strong>172</strong></td>
+<td style="text-align: center;"><strong>200</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Test at <span class="math inline">\(\alpha = 0.05\)</span> whether the type of ward is associated with CAUTI. SPSS reports Pearson Chi-Square Asymp. Sig. (2-sided) <span class="math inline">\(= .014\)</span>.</p>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Lab 5.2: Chi-square test (Crosstabs)</h2>
+<div class="plan-flow">
+<div class="plan-step"><span class="plan-arrow">→</span> Quiz F2</div>
+</div>
+</section>
 <section id="statistical-testing-on-quantitative-data" class="slide level2">
 <h2>Statistical Testing on Quantitative Data</h2>
 <p>The two t-tests in this section compare <strong>means</strong>. Like the confidence intervals in Chapter 4, they rely on the data (or the sample means) being approximately <strong>normal</strong>.</p>
@@ -761,6 +822,38 @@ s_p &amp;= \sqrt{\frac{(40-1)(6.8)^2 + (40-1)(7.2)^2}{40+40-2}}
 </div>
 </div>
 </div>
+</section>
+<section id="your-turn-5.3-independent-samples-t-test" class="slide level2">
+<h2>Your Turn 5.3: Independent Samples t-Test</h2>
+<p>A study compared the weight loss (kg) after 12 weeks between patients in a diet-and-exercise programme and patients receiving usual care.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Group</th>
+<th style="text-align: center;">n</th>
+<th style="text-align: center;">Mean weight loss</th>
+<th style="text-align: center;">SD</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">6.5</td>
+<td style="text-align: center;">2.1</td>
+</tr>
+<tr class="even">
+<td>Usual care</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">4.1</td>
+<td style="text-align: center;">2.5</td>
+</tr>
+</tbody>
+</table>
+<p>SPSS gives Levene’s test Sig. <span class="math inline">\(= .482\)</span>. Test at <span class="math inline">\(\alpha = 0.05\)</span> whether the mean weight loss differs between the two groups.</p>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Quiz F3</h2>
 </section>
 <section id="paired-samples-t-test" class="slide level2">
 <h2>Paired Samples t-Test</h2>
@@ -908,6 +1001,78 @@ Table&nbsp;5: DBP Before and After Lifestyle Intervention (n = 10 patients)
 <p>We <strong>reject <span class="math inline">\(H_0\)</span></strong>. Mean diastolic blood pressure changed significantly after the intervention (<span class="math inline">\(t = 14.57\)</span>, <span class="math inline">\(df = 9\)</span>, <span class="math inline">\(p &lt; 0.001\)</span>). Because <span class="math inline">\(\bar{d}\)</span> = Before − After is positive, DBP <strong>decreased</strong>, by <strong>6.8 mmHg</strong> on average.</p>
 </div>
 </div>
+</div>
+</section>
+<section id="your-turn-5.4-paired-samples-t-test" class="slide level2">
+<h2>Your Turn 5.4: Paired Samples t-Test</h2>
+<p>The heart rate (beats per minute) of 8 anxious patients was measured before and after 10 minutes of slow-breathing exercise. The differences are approximately normally distributed.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Patient</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Before</td>
+<td style="text-align: center;">88</td>
+<td style="text-align: center;">92</td>
+<td style="text-align: center;">85</td>
+<td style="text-align: center;">96</td>
+<td style="text-align: center;">90</td>
+<td style="text-align: center;">84</td>
+<td style="text-align: center;">94</td>
+<td style="text-align: center;">87</td>
+</tr>
+<tr class="even">
+<td>After</td>
+<td style="text-align: center;">82</td>
+<td style="text-align: center;">85</td>
+<td style="text-align: center;">83</td>
+<td style="text-align: center;">88</td>
+<td style="text-align: center;">86</td>
+<td style="text-align: center;">82</td>
+<td style="text-align: center;">87</td>
+<td style="text-align: center;">84</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(d\)</span> = Before <span class="math inline">\(-\)</span> After</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(d^2\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p>Test at <span class="math inline">\(\alpha = 0.05\)</span> whether the mean heart rate changed.</p>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Lab 5.1: Independent- and paired-samples t-tests</h2>
+<div class="plan-flow">
+<div class="plan-step"><span class="plan-arrow">→</span> Quiz F4</div>
 </div>
 </section>
 <section id="statistical-testing-on-rank-data" class="slide level2">
@@ -1142,6 +1307,32 @@ Table&nbsp;6: Pain scores and their ranks (n1 = n2 = 6)
 </div>
 </div>
 </section>
+<section id="your-turn-5.5-mann-whitney-u-test" class="slide level2">
+<h2>Your Turn 5.5: Mann-Whitney U Test</h2>
+<p>Patients on two wards rated their satisfaction with nursing care on a scale of 0–10 (<strong>ordinal</strong>). Different patients were on each ward.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Ward</th>
+<th>Satisfaction scores</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ward A</td>
+<td>8, 9, 7, 9, 6, 8</td>
+</tr>
+<tr class="even">
+<td>Ward B</td>
+<td>5, 6, 4, 7, 3, 5</td>
+</tr>
+</tbody>
+</table>
+<p>Test at <span class="math inline">\(\alpha = 0.05\)</span> whether satisfaction differs between the two wards.</p>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Quiz F5</h2>
+</section>
 <section id="wilcoxon-signed-ranks-test-for-two-related-groups" class="slide level2 scrollable">
 <h2>Wilcoxon Signed-Ranks Test for Two Related Groups</h2>
 <h3 id="when-to-use-4">When to Use</h3>
@@ -1365,6 +1556,50 @@ Table&nbsp;7: Blood clotting time using two solutions (n = 8 patients), with sig
 </div>
 </div>
 </section>
+<section id="your-turn-5.6-wilcoxon-signed-ranks-test" class="slide level2">
+<h2>Your Turn 5.6: Wilcoxon Signed-Ranks Test</h2>
+<p>Sleep quality (0–10, <strong>ordinal</strong>) of 8 patients was rated before and after one week of music therapy at bedtime.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Patient</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Before</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr class="even">
+<td>After</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p>Test at <span class="math inline">\(\alpha = 0.05\)</span> whether sleep quality changed. Use <span class="math inline">\(d\)</span> = Before <span class="math inline">\(-\)</span> After.</p>
+</section>
 <section id="choosing-the-right-test" class="slide level2">
 <h2>Choosing the Right Test</h2>
 <div class="cell">
@@ -1446,6 +1681,15 @@ Figure&nbsp;2: Decision flowchart for selecting the correct test (two-group comp
 </div>
 </div>
 </div>
+</section>
+<section id="your-turn-5.7-choosing-the-right-test" class="slide level2">
+<h2>Your Turn 5.7: Choosing the Right Test</h2>
+<p>Choose the most appropriate test for each study: chi-square, independent-samples t test, paired-samples t test, Mann-Whitney U test or Wilcoxon signed-ranks test.</p>
+<p><strong>(a)</strong> Whether the proportion of patients who fell (yes / no) differs between wards with bed alarms and wards without.</p>
+<p><strong>(b)</strong> The mean systolic blood pressure of 25 patients before and after a salt-reduction programme; the differences are normally distributed.</p>
+<p><strong>(c)</strong> Satisfaction with care (very dissatisfied to very satisfied) of patients in two different hospitals.</p>
+<p><strong>(d)</strong> The mean birth weight of babies of mothers who smoked and of mothers who did not; birth weight is normally distributed in both groups.</p>
+<p><strong>(e)</strong> Pain score (0–10) of the same patients before and after a back massage.</p>
 </section>
 <section id="key-takeaways" class="slide level2 scrollable">
 <h2>Key Takeaways</h2>
@@ -1555,6 +1799,12 @@ Figure&nbsp;2: Decision flowchart for selecting the correct test (two-group comp
 </tr>
 </tbody>
 </table>
+</section>
+<section class="slide level2 plan-slide">
+<h2>Lab 5.3: Mann-Whitney and Wilcoxon</h2>
+<div class="plan-flow">
+<div class="plan-step"><span class="plan-arrow">→</span> Quiz F6</div>
+</div>
 </section>
 <section id="exercises" class="slide level2">
 <h2>Exercises</h2>

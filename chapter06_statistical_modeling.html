@@ -205,6 +205,7 @@ window.Quarto = {
   <li><a href="#testing-whether-r-is-significant" id="toc-testing-whether-r-is-significant" class="nav-link" data-scroll-target="#testing-whether-r-is-significant">Testing Whether <span class="math inline">\(r\)</span> Is Significant</a></li>
   </ul></li>
   <li><a href="#example-1-calculating-and-testing-pearsons-r" id="toc-example-1-calculating-and-testing-pearsons-r" class="nav-link" data-scroll-target="#example-1-calculating-and-testing-pearsons-r">Example 1: Calculating and Testing Pearson’s r</a></li>
+  <li><a href="#your-turn-6.1-calculating-and-testing-pearsons-r" id="toc-your-turn-6.1-calculating-and-testing-pearsons-r" class="nav-link" data-scroll-target="#your-turn-6.1-calculating-and-testing-pearsons-r">Your Turn 6.1: Calculating and Testing Pearson’s r</a></li>
   </ul></li>
   <li><a href="#simple-linear-regression" id="toc-simple-linear-regression" class="nav-link" data-scroll-target="#simple-linear-regression">Simple Linear Regression</a>
   <ul class="collapse">
@@ -212,10 +213,12 @@ window.Quarto = {
   <li><a href="#estimating-the-coefficients" id="toc-estimating-the-coefficients" class="nav-link" data-scroll-target="#estimating-the-coefficients">Estimating the Coefficients</a></li>
   <li><a href="#the-coefficient-of-determination-r2" id="toc-the-coefficient-of-determination-r2" class="nav-link" data-scroll-target="#the-coefficient-of-determination-r2">The Coefficient of Determination (<span class="math inline">\(R^2\)</span>)</a></li>
   <li><a href="#example-2-fitting-a-regression-line" id="toc-example-2-fitting-a-regression-line" class="nav-link" data-scroll-target="#example-2-fitting-a-regression-line">Example 2: Fitting a Regression Line</a></li>
+  <li><a href="#your-turn-6.2-fitting-a-regression-line" id="toc-your-turn-6.2-fitting-a-regression-line" class="nav-link" data-scroll-target="#your-turn-6.2-fitting-a-regression-line">Your Turn 6.2: Fitting a Regression Line</a></li>
   <li><a href="#testing-the-significance-of-the-regression" id="toc-testing-the-significance-of-the-regression" class="nav-link" data-scroll-target="#testing-the-significance-of-the-regression">Testing the Significance of the Regression</a></li>
   <li><a href="#assumptions-of-linear-regression" id="toc-assumptions-of-linear-regression" class="nav-link" data-scroll-target="#assumptions-of-linear-regression">Assumptions of Linear Regression</a></li>
   <li><a href="#reading-spss-regression-output" id="toc-reading-spss-regression-output" class="nav-link" data-scroll-target="#reading-spss-regression-output">Reading SPSS Regression Output</a></li>
   <li><a href="#example-3-interpreting-spss-output" id="toc-example-3-interpreting-spss-output" class="nav-link" data-scroll-target="#example-3-interpreting-spss-output">Example 3: Interpreting SPSS Output</a></li>
+  <li><a href="#your-turn-6.3-interpreting-spss-output" id="toc-your-turn-6.3-interpreting-spss-output" class="nav-link" data-scroll-target="#your-turn-6.3-interpreting-spss-output">Your Turn 6.3: Interpreting SPSS Output</a></li>
   </ul></li>
   <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways">Key Takeaways</a>
   <ul class="collapse">
@@ -651,6 +654,136 @@ Table&nbsp;8.3: Column totals needed for r (the same totals are reused for the r
 <p><strong>Conclusion:</strong> There is a significant positive linear relationship between age and systolic blood pressure (<span class="math inline">\(r = 0.94\)</span>, <span class="math inline">\(df = 6\)</span>, <span class="math inline">\(p = 0.001\)</span>): older adults tend to have higher SBP.</p>
 </div>
 </div>
+</section>
+<section id="your-turn-6.1-calculating-and-testing-pearsons-r" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn-6.1-calculating-and-testing-pearsons-r">Your Turn 6.1: Calculating and Testing Pearson’s r</h2>
+<p>A nurse records the hours of exercise per week (<span class="math inline">\(x\)</span>) and the resting heart rate (<span class="math inline">\(y\)</span>, beats per minute) of 6 adults:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Adult</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exercise <span class="math inline">\(x\)</span> (hours/week)</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr class="even">
+<td>Heart rate <span class="math inline">\(y\)</span> (bpm)</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">82</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">76</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">71</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(a)</strong> Make a table of <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>, <span class="math inline">\(x^2\)</span>, <span class="math inline">\(y^2\)</span> and <span class="math inline">\(xy\)</span>, and calculate Pearson’s <span class="math inline">\(r\)</span> (3 decimals).</p>
+<p><strong>(b)</strong> Describe the relationship.</p>
+<p><strong>(c)</strong> Test at <span class="math inline">\(\alpha = 0.05\)</span> whether there is a significant linear relationship.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution: Your Turn 6.1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(a)</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x^2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y^2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(xy\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">6,400</td>
+<td style="text-align: center;">80</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">82</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6,724</td>
+<td style="text-align: center;">164</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">5,625</td>
+<td style="text-align: center;">225</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">76</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">5,776</td>
+<td style="text-align: center;">380</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">36</td>
+<td style="text-align: center;">4,900</td>
+<td style="text-align: center;">420</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">71</td>
+<td style="text-align: center;">64</td>
+<td style="text-align: center;">5,041</td>
+<td style="text-align: center;">568</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>25</strong></td>
+<td style="text-align: center;"><strong>454</strong></td>
+<td style="text-align: center;"><strong>139</strong></td>
+<td style="text-align: center;"><strong>34,466</strong></td>
+<td style="text-align: center;"><strong>1,837</strong></td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[n\sum xy - \sum x \sum y = 6(1{,}837) - 25(454) = 11{,}022 - 11{,}350 = -328\]</span> <span class="math display">\[n\sum x^2 - \left(\sum x\right)^2 = 6(139) - 25^2 = 834 - 625 = 209\]</span> <span class="math display">\[n\sum y^2 - \left(\sum y\right)^2 = 6(34{,}466) - 454^2 = 206{,}796 - 206{,}116 = 680\]</span> <span class="math display">\[r = \frac{-328}{\sqrt{209 \times 680}} = \frac{-328}{\sqrt{142{,}120}} = \frac{-328}{376.988} = \mathbf{-0.870}\]</span></p>
+<p><strong>(b)</strong> A <strong>very strong negative</strong> linear relationship (<span class="math inline">\(|r| \geq 0.80\)</span>): adults who exercise more tend to have a lower resting heart rate.</p>
+<p><strong>(c)</strong></p>
+<p><strong>Step 1.</strong> <span class="math inline">\(H_0: \rho = 0\)</span>; <span class="math inline">\(H_1: \rho \neq 0\)</span></p>
+<p><strong>Step 2.</strong> <span class="math inline">\(\alpha = 0.05\)</span></p>
+<p><strong>Step 3.</strong> <span class="math display">\[t_{cal} = \frac{r\sqrt{n-2}}{\sqrt{1-r^2}} = \frac{-0.870\sqrt{4}}{\sqrt{1 - 0.757}} = \frac{-1.740}{0.493} = \mathbf{-3.529}, \qquad df = 6 - 2 = 4\]</span></p>
+<p><strong>Step 4.</strong> <span class="math inline">\(t_{0.975,\,4} = 2.776\)</span>. Since <span class="math inline">\(|t_{cal}| = 3.529 &gt; 2.776\)</span>, the test statistic falls in the rejection region.</p>
+<p><strong>Step 5.</strong> <strong>Reject <span class="math inline">\(H_0\)</span>.</strong> At the 0.05 level, there is a significant negative linear relationship between hours of exercise and resting heart rate.</p>
+</div>
+</div>
+</div>
+<hr>
+<div class="quiz" data-steps="Quiz F7 | Lab 6.2: Correlation (Bivariate) | Quiz F8">
+
+</div>
 <hr>
 </section>
 </section>
@@ -832,6 +965,33 @@ Figure&nbsp;9.1: Least squares regression line minimizes the sum of squared resi
 Figure&nbsp;9.2: Scatter plot with fitted regression line: Age vs.&nbsp;Systolic Blood Pressure
 </figcaption>
 </figure>
+</div>
+</div>
+</div>
+</section>
+<section id="your-turn-6.2-fitting-a-regression-line" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn-6.2-fitting-a-regression-line">Your Turn 6.2: Fitting a Regression Line</h2>
+<p>Use the data in Your Turn 6.1 (exercise <span class="math inline">\(x\)</span>, heart rate <span class="math inline">\(y\)</span>).</p>
+<p><strong>(a)</strong> Find the regression equation <span class="math inline">\(\hat{Y} = b_0 + b_1 X\)</span>.</p>
+<p><strong>(b)</strong> Interpret the slope.</p>
+<p><strong>(c)</strong> Predict the resting heart rate of an adult who exercises 4 hours per week.</p>
+<p><strong>(d)</strong> Calculate and interpret <span class="math inline">\(R^2\)</span>.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution: Your Turn 6.2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(a)</strong> Reusing the numbers from Your Turn 6.1: <span class="math display">\[b_1 = \frac{-328}{209} = -1.5694\]</span> <span class="math display">\[\bar{x} = \frac{25}{6} = 4.1667, \qquad \bar{y} = \frac{454}{6} = 75.6667\]</span> <span class="math display">\[b_0 = \bar{y} - b_1\bar{x} = 75.6667 - (-1.5694)(4.1667) = 75.6667 + 6.5392 = 82.21\]</span> <span class="math display">\[\boxed{\hat{Y} = 82.21 - 1.5694X}\]</span></p>
+<p><strong>(b)</strong> For each extra hour of exercise per week, the resting heart rate <strong>decreases</strong> by about <strong>1.57 beats per minute</strong> on average.</p>
+<p><strong>(c)</strong> <span class="math inline">\(\hat{Y} = 82.21 - 1.5694(4) = 82.21 - 6.28 = \mathbf{75.9}\)</span> bpm</p>
+<p><strong>(d)</strong> <span class="math inline">\(R^2 = r^2 = (-0.8701)^2 = \mathbf{0.757}\)</span>. Hours of exercise explain <strong>75.7%</strong> of the variation in resting heart rate; the other 24.3% is due to other factors.</p>
 </div>
 </div>
 </div>
@@ -1141,6 +1301,91 @@ Table&nbsp;9.4: SPSS Output: Coefficients Table
 <p><strong>Prediction example:</strong> A person with BMI = 28 kg/m²: <span class="math display">\[\hat{Y} = 48.32 + 2.91 \times 28 = 48.32 + 81.48 = 129.8 \text{ mg/dL}\]</span></p>
 </div>
 </div>
+</section>
+<section id="your-turn-6.3-interpreting-spss-output" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn-6.3-interpreting-spss-output">Your Turn 6.3: Interpreting SPSS Output</h2>
+<p>A researcher uses SPSS to study whether <strong>gestational age (weeks)</strong> predicts <strong>birth weight (g)</strong> in 50 babies.</p>
+<p><strong>Model Summary:</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">R</th>
+<th style="text-align: center;">R²</th>
+<th style="text-align: center;">Adjusted R²</th>
+<th style="text-align: center;">Std. Error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.742</td>
+<td style="text-align: center;">0.551</td>
+<td style="text-align: center;">0.542</td>
+<td style="text-align: center;">312.6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Coefficients:</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: center;">B</th>
+<th style="text-align: center;">Std. Error</th>
+<th style="text-align: center;">t</th>
+<th style="text-align: center;">Sig.</th>
+<th style="text-align: center;">Lower</th>
+<th style="text-align: center;">Upper</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Constant</td>
+<td style="text-align: center;">-3,410.5</td>
+<td style="text-align: center;">812.3</td>
+<td style="text-align: center;">-4.20</td>
+<td style="text-align: center;">&lt; 0.001</td>
+<td style="text-align: center;">-5,044.0</td>
+<td style="text-align: center;">-1,777.0</td>
+</tr>
+<tr class="even">
+<td>Gestational age</td>
+<td style="text-align: center;">172.4</td>
+<td style="text-align: center;">22.4</td>
+<td style="text-align: center;">7.70</td>
+<td style="text-align: center;">&lt; 0.001</td>
+<td style="text-align: center;">127.4</td>
+<td style="text-align: center;">217.4</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Lower and Upper are the 95% Confidence Interval for B.)</em></p>
+<p><strong>(a)</strong> Which variable is <span class="math inline">\(X\)</span> and which is <span class="math inline">\(Y\)</span>?</p>
+<p><strong>(b)</strong> Describe the correlation and interpret <span class="math inline">\(R^2\)</span>.</p>
+<p><strong>(c)</strong> Write the regression equation and interpret the slope.</p>
+<p><strong>(d)</strong> Is gestational age a significant predictor? Give two reasons from the output.</p>
+<p><strong>(e)</strong> Does the Constant have a clinical meaning here?</p>
+<p><strong>(f)</strong> Predict the birth weight of a baby born at 38 weeks.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution: Your Turn 6.3
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(a)</strong> <span class="math inline">\(X\)</span> = gestational age (the predictor); <span class="math inline">\(Y\)</span> = birth weight (the outcome).</p>
+<p><strong>(b)</strong> <span class="math inline">\(r = 0.742\)</span>: a <strong>strong positive</strong> relationship. <span class="math inline">\(R^2 = 0.551\)</span>: gestational age explains <strong>55.1%</strong> of the variation in birth weight.</p>
+<p><strong>(c)</strong> <span class="math inline">\(\widehat{\text{Birth weight}} = -3{,}410.5 + 172.4 \times \text{Gestational age}\)</span>. For each extra week of gestation, birth weight increases by <strong>172.4 g</strong> on average.</p>
+<p><strong>(d)</strong> <strong>Yes.</strong> In the Gestational age row, Sig. <span class="math inline">\(&lt; 0.001 &lt; 0.05\)</span>, and the 95% CI for B (127.4 to 217.4) does <strong>not include 0</strong>.</p>
+<p><strong>(e)</strong> <strong>No.</strong> The Constant is the predicted birth weight at a gestational age of 0 weeks, which is impossible and far outside the data, so it has no clinical meaning (a negative weight shows this clearly).</p>
+<p><strong>(f)</strong> <span class="math inline">\(\hat{Y} = -3{,}410.5 + 172.4(38) = -3{,}410.5 + 6{,}551.2 = \mathbf{3{,}140.7}\)</span> g</p>
+</div>
+</div>
+</div>
 <hr>
 </section>
 </section>
@@ -1227,6 +1472,9 @@ Table&nbsp;9.4: SPSS Output: Coefficients Table
 </tr>
 </tbody>
 </table>
+<div class="quiz" data-steps="Quiz F9 | Lab 6.1: Simple linear regression | Quiz F10">
+
+</div>
 <hr>
 </section>
 </section>
